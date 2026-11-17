@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
-workflow-type: ht
-source-wordcount: '856'
-ht-degree: 100%
+source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+workflow-type: tm+mt
+source-wordcount: '853'
+ht-degree: 98%
 ---
 # Configurer le pipeline {#configuring-pipeline}
 
@@ -60,7 +60,7 @@ Avant de commencer cette configuration, vérifiez que vous disposez des élémen
 * Un accès de développement à votre organisation.
 * Une configuration de déclencheurs valide dans Adobe Analytics.
 
-Une authentification est requise, car le pipeline est hébergé dans Adobe Experience Cloud. Celui-ci utilise une authentification prise en charge via un projet Adobe Developer.
+L&#39;authentification est requise, car le pipeline est hébergé dans le [!DNL Adobe CX Enterprise]. Celui-ci utilise une authentification prise en charge via un projet Adobe Developer.
 
 ## Étape 1 : créer/mettre à jour votre projet Adobe Developer {#creating-adobe-io-project}
 
@@ -185,4 +185,4 @@ Pour valider la configuration du pipeline pour l&#39;approvisionnement, procéde
 
 * Vérifiez que le processus `pipelined` est en cours d&#39;exécution.
 * Recherchez les logs de connexion du pipeline dans le fichier `pipelined.log`.
-* Vérifiez la connexion et si des pings sont reçus. Les clients hébergés peuvent utiliser l depuis la console cliente.
+* Vérifiez la connexion et si des pings sont reçus. Les clients hébergés peuvent utiliser laa surveillance depuis la console cliente.

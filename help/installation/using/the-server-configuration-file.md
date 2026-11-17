@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Optimization
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
-workflow-type: ht
+source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+workflow-type: tm+mt
 source-wordcount: '8113'
-ht-degree: 100%
+ht-degree: 99%
 ---
 # Le fichier de configuration du serveur{#the-server-configuration-file}
 
@@ -810,7 +810,7 @@ Voici les différents paramètres du nœud **module**. Il s’agit de la configu
 
 ## monitoring {#monitoring}
 
-Voici les différents paramètres du nœud ****. Il s’agit de la configuration du service de surveillance.
+Voici les différents paramètres du nœud **surveillance**. Il s’agit de la configuration du service de surveillance.
 
 <table> 
  <thead> 
@@ -1646,9 +1646,9 @@ Voici les différents paramètres du nœud **mta**. Il s’agit de la configurat
    <td> statServerAddress<br /> </td> 
    <td> Adresse du serveur des statistiques des diffusions, sous la forme 
     &lt;dns or ip&gt; 
-      <code>[</code>: 
+      <code>&lbrack;</code>: 
      &lt;port&gt; 
-       <code>]</code>. Voir 
+       <code>&rbrack;</code>. Voir 
       <a href="../../installation/using/email-deliverability.md#coordinates-of-the-statistics-server" target="_blank">Coordonnées du serveur de statistiques</a>. 
       <br /> 
      </td> 
@@ -3326,7 +3326,7 @@ Pour plus d’informations, consultez cette [section](../../installation/using/d
  <tbody> 
   <tr> 
    <td> IMSOrgId<br /> </td> 
-   <td> Identifiant de l’organisation : identifiant d’organisation unique dans Adobe Experience Cloud, utilisé notamment pour le service VisitorID et le SSO de l’IMS. <br /> </td> 
+   <td> Identifiant de l'organisation : identifiant d'organisation unique au sein du Adobe CX Enterprise, utilisé notamment pour le service VisitorID et le SSO IMS. <br /> </td> 
    <td> Chaîne <br /> </td> 
    <td> <br /> </td> 
   </tr> 

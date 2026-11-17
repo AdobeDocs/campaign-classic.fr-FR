@@ -30,10 +30,10 @@ subfeature_v2:
     internal-label: Target integration
   - id: d6330382-c886-4f7a-a4f7-74e3f36c0d9c
     internal-label: Audiences
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
-workflow-type: ht
-source-wordcount: '648'
-ht-degree: 100%
+source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+workflow-type: tm+mt
+source-wordcount: '642'
+ht-degree: 93%
 ---
 # Import et export d&#39;audiences{#importing-and-exporting-audiences}
 
@@ -48,7 +48,7 @@ Vous pouvez importer des audiences/segments à partir d’Audience Manager dans 
 
    ![](assets/aam_import_audience.png)
 
-1. Dans la fenêtre qui s’ouvre, cliquez sur **[!UICONTROL Sélectionner une audience partagée]** afin d’accéder à la liste des audiences partagées/segments disponibles à partir des autres solutions Adobe Experience Cloud.
+1. Dans la fenêtre qui s’ouvre, cliquez sur **[!UICONTROL Sélectionner une audience partagée]** pour accéder à la liste des audiences partagées/segments disponibles à partir des autres [!DNL Adobe CX Enterprise] solutions.
 1. Sélectionnez une audience et confirmez. Les informations de l’audience sont automatiquement renseignées.
 
    Veuillez noter que pour pouvoir importer une audience partagée, le produit **[!UICONTROL Audience partagée]** devrait vous être assigné dans la console d&#39;administration et vous devriez être administrateur dans Audience Manager. Pour en savoir plus à ce sujet, consultez la [documentation de la console d&#39;administration](https://helpx.adobe.com/fr/enterprise/managing/user-guide.html).
@@ -99,7 +99,7 @@ Vous pouvez exporter une audience à partir d’Adobe Campaign vers Audience M
 
 L’audience est ensuite exportée. L’activité de sauvegarde d’audience comporte deux transitions sortantes. La transition principale contient les personnes destinataires qui ont été exportées avec succès. L’autre transition contient les personnes destinataires qui n’auraient pas pu être mappées avec un identifiant de visiteur ou de visiteuse, ou un identifiant déclaré.
 
-La synchronisation entre les solutions prend entre 24 et 36 heures. Au terme de cette période, vous pouvez accéder à votre nouvelle audience et la réutiliser dans d’autres solutions Adobe Experience Cloud. Pour plus d’informations sur l’utilisation d’une audience partagée Adobe Campaign, consultez cette [documentation](https://experienceleague.adobe.com/fr/docs/core-services/interface/services/audiences/create){target="_blank"}.
+La synchronisation entre les solutions prend entre 24 et 36 heures. Passé ce délai, vous pourrez trouver votre nouvelle audience et la réutiliser dans d&#39;autres solutions [!DNL CX Enterprise]. Pour plus d’informations sur l’utilisation d’une audience partagée Adobe Campaign, consultez cette [documentation](https://experienceleague.adobe.com/fr/docs/core-services/interface/services/audiences/create){target="_blank"}.
 
 >[!NOTE]
 >

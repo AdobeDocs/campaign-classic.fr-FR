@@ -33,10 +33,10 @@ topic_v2:
     internal-label: Implementation
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: f079b19ac78b331499a6f3cf5fcc21e55827998c
-workflow-type: ht
-source-wordcount: '1204'
-ht-degree: 100%
+source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+workflow-type: tm+mt
+source-wordcount: '1202'
+ht-degree: 98%
 ---
 # Mise à jour des versions {#rn-overview}
 
@@ -198,4 +198,4 @@ Une équipe constituée de représentants et représentantes de l’assistance c
 * [Fonctionnalités obsolètes et supprimées](../../rn/using/deprecated-features.md)
 * [FAQ sur la mise à niveau de build](../../platform/using/faq-build-upgrade.md)
 
-Pour être informé des nouvelles versions de la solution Experience Cloud, abonnez-vous à la [Mise à jour produit prioritaire d’Adobe](https://www.adobe.com/fr/subscription/priority-product-update.html).
+Pour être informé des nouvelles versions de la solution [!DNL Adobe CX Enterprise], abonnez-vous à la [Mise à jour prioritaire des produits Adobe](https://www.adobe.com/fr/subscription/priority-product-update.html).

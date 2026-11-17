@@ -1,6 +1,6 @@
 ---
-title: Migrer vers Adobe Identity Management System (IMS)
-description: Découvrez comment migrer votre processus d’authentification vers Adobe Identity Management System (IMS).
+title: Migrer vers le système de gestion des identités (IMS) Adobe
+description: Découvrez comment migrer votre processus d’authentification vers le système de gestion des identités (IMS) Adobe.
 exl-id: 84853dbe-8b6f-4875-b29a-c1b755423a3c
 TQID: 'https://experienceleague.adobe.com/DKwv-rLrgm0ce9cycT1QMtBgQP-2pnMNhqHlH1xJWvo'
 product_v2:
@@ -19,14 +19,14 @@ subfeature_v2:
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 3e213ecc670d5a3cb8299c092ccbb5303858327d
-workflow-type: ht
-source-wordcount: '479'
-ht-degree: 100%
+source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+workflow-type: tm+mt
+source-wordcount: '476'
+ht-degree: 93%
 ---
-# Migrer vers Adobe Identity Management System (IMS) {#migrate-to-ims}
+# Migrer vers le système de gestion des identités (IMS) Adobe {#migrate-to-ims}
 
-Dans le cadre de ses efforts constants pour renforcer la sécurité et le processus d’authentification, Adobe Campaign recommande vivement de migrer le mode d’authentification de l’utilisateur final ou de l’utilisatrice finale et de passer de l’authentification native par nom d’utilisateur ou d’utilisatrice/mot de passe à [Adobe Identity Management System (IMS)](https://helpx.adobe.com/fr/enterprise/using/identity.html){target="_blank"}.
+Dans le cadre de ses efforts constants pour renforcer la sécurité et le processus d’authentification, Adobe Campaign recommande vivement de migrer le mode d’authentification de l’utilisateur final ou de l’utilisatrice finale et de passer de l’authentification native par nom d’utilisateur ou d’utilisatrice/mot de passe au [système de gestion des identités (IMS) Adobe](https://helpx.adobe.com/fr/enterprise/using/identity.html){target="_blank"}.
 
 De plus, l’application cliente Adobe Campaign appelle désormais les API Campaign directement à l’aide du jeton de compte technique IMS. Vous devez migrer vos opérateurs et opératrices techniques vers Adobe Developer Console.
 
@@ -37,7 +37,7 @@ De plus, l’application cliente Adobe Campaign appelle désormais les API Campa
 
 ## Étapes de migration {#ims-steps}
 
-La migration vers [Adobe Identity Management System (IMS)](https://helpx.adobe.com/fr/enterprise/using/identity.html){target="_blank"} est un impératif de sécurité pour rendre vos environnements sécurisés et normalisés, car la plupart des autres solutions et applications Adobe Experience Cloud sont déjà sur IMS.
+La migration vers [Adobe Identity Management System (IMS)](https://helpx.adobe.com/fr/enterprise/using/identity.html){target="_blank"} est un impératif de sécurité pour rendre vos environnements sécurisés et normalisés, car la plupart des autres solutions et applications [!DNL Adobe CX Enterprise] sont déjà sur IMS.
 
 Adobe vous aide dans cet effort de migration. Vous trouverez le contexte détaillé et les instructions étape par étape dans les articles ci-dessous.
 
@@ -61,17 +61,17 @@ Ces versions de Campaign sont présentées dans la section [Notes de mise à jou
 
 ### Quand puis-je démarrer la migration ? {#ims-migration-start}
 
-Il est recommandé, lors de la migration vers [Adobe Identity Management System (IMS)](https://helpx.adobe.com/fr/enterprise/using/identity.html){target="_blank"}, de mettre à niveau votre environnement vers Campaign Classic v7.4.1 (ou une [version compatible avec la migration IMS](#ims-versions)).
+Il est recommandé, lors de la migration vers le [système de gestion des identités (IMS) Adobe](https://helpx.adobe.com/fr/enterprise/using/identity.html){target="_blank"}, de mettre à niveau votre environnement vers Campaign Classic v7.4.1 (ou une [version compatible avec la migration IMS](#ims-versions)).
 
 Vous pouvez démarrer la migration IMS sur votre environnement d’évaluation une fois qu’il a été mis à niveau vers la dernière version, puis planifier en conséquence l’environnement de production.
 
 ### Que se passe-t-il après la mise à niveau de version vers Campaign Classic v7.4.1 ? {#ims-migration-after-upgrade}
 
-Une fois vos environnements mis à niveau vers Campaign Classic v7.4.1 (ou une [version compatible avec la migration IMS](#ims-versions)), vous pouvez commencer votre transition vers [Adobe Identity Management System (IMS)](https://helpx.adobe.com/fr/enterprise/using/identity.html){target="_blank"}.
+Une fois vos environnements mis à niveau vers Campaign Classic v7.4.1 (ou une [version compatible avec la migration IMS](#ims-versions)), vous pouvez commencer votre transition vers le [système de gestion des identités (IMS) Adobe](https://helpx.adobe.com/fr/enterprise/using/identity.html){target="_blank"}.
 
 ### Quand la migration est-elle terminée ? {#ims-migration-end}
 
-Une fois la migration des utilisateurs et des utilisatrices finaux et la migration des opérateurs et des opératrices techniques vers Adobe Identity Management System (IMS) terminée, vous devez mettre à jour votre environnement pour supprimer les options spécifiques à l’authentification native et qui ne sont plus applicables à l’authentification IMS. Cette mise à jour est disponible uniquement à partir de Campaign v7.4.1. [En savoir plus](impact-ims-migration.md)
+Une fois la migration des utilisateurs et des utilisatrices finaux et la migration des opérateurs et des opératrices techniques vers le système de gestion des identités (IMS) Adobe terminée, vous devez mettre à jour votre environnement pour supprimer les options spécifiques à l’authentification native et qui ne sont plus applicables à l’authentification IMS. Cette mise à jour est disponible uniquement à partir de Campaign v7.4.1. [En savoir plus](impact-ims-migration.md)
 
 
 
@@ -80,4 +80,4 @@ Une fois la migration des utilisateurs et des utilisatrices finaux et la migrati
 * [Migration des utilisateurs et des utilisatrices finaux vers IMS](migrate-users-to-ims.md)
 * [Migration des opérateurs et des opératrices techniques vers Adobe Developer Console](ims-migration.md)
 * [Dernières notes de mise à jour d’Adobe Campaign Classic v7](../../rn/using/latest-release.md)
-* [Présentation d’Adobe Identity Management System (IMS)](https://helpx.adobe.com/fr/enterprise/using/identity.html){target="_blank"}
+* [Présentation du système de gestion des identités (IMS) Adobe](https://helpx.adobe.com/fr/enterprise/using/identity.html){target="_blank"}
