@@ -35,10 +35,10 @@ level_v2:
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
-workflow-type: ht
-source-wordcount: '212'
-ht-degree: 100%
+source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+workflow-type: tm+mt
+source-wordcount: '209'
+ht-degree: 91%
 ---
 # Utiliser Adobe Campaign et Adobe Analytics {#adobe-analytics-connector-gs}
 
@@ -48,14 +48,14 @@ Le connecteur Adobe Analytics permet à Adobe Campaign et Adobe Analytics d�
 
 Avant de commencer à utiliser le connecteur Adobe Campaign-Adobe Analytics, tenez compte des mécanismes de sécurisation et conditions préalables suivants.
 
-* Pour cette intégration, une connexion à Campaign avec Adobe Identity Management System (IMS) est requise. [En savoir plus](../../integrations/using/about-adobe-id.md).
+* Pour cette intégration, une connexion à Campaign avec le système de gestion des identités (IMS) Adobe est requise. [En savoir plus](../../integrations/using/about-adobe-id.md).
 
 * Le connecteur Adobe Analytics n’est pas compatible avec les messages transactionnels (Message Center).
 
 * Le module complémentaire de connecteur Web Analytics doit être installé sur votre environnement, via le package dédié.
 
   * Pour les implémentations hybrides et On-premise, assurez-vous de suivre les étapes d’approvisionnement décrites sur cette [page](adobe-analytics-provisioning.md).
-  * En tant qu’utilisateur ou utilisatrice Hoster ou Managed Cloud Services, contactez Adobe pour connecter Campaign aux services et aux solutions Adobe Experience Cloud.
+  * En tant qu&#39;utilisateur Hoster ou Managed Cloud Services, contactez Adobe pour connecter Campaign aux services et solutions [!DNL Adobe CX Enterprise].
 
 
 ## Configuration et utilisation {#adobe-analytics-connector-usage}

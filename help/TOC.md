@@ -8,9 +8,9 @@ user-guide-description: Documentation du produit Adobe Campaign Classic v7.
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: 77efa1dcdb82a478e93565e84099d568f6a5f5fe
+source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
 workflow-type: tm+mt
-source-wordcount: '1353'
+source-wordcount: '1350'
 ht-degree: 97%
 ---
 
@@ -388,7 +388,7 @@ ht-degree: 97%
     + [Configuration de l’accès au rapport](reporting/using/configuring-access-to-the-report.md)
     + [Agir sur les rapports](reporting/using/actions-on-reports.md)
   + [Concevoir des rapports avec des cubes](reporting/using/ac-cubes.md)
-+ Intégrer à Adobe Experience Cloud {#integrating-with-adobe-experience-cloud}
++ Intégrer à [!DNL Adobe CX Enterprise] {#integrating-with-adobe-experience-cloud}
   + [Commencer avec les intégrations de Campaign](integrations/using/about-campaign-integrations.md)
   + [Créer votre compte technique Adobe](integrations/using/oauth-technical-account.md)
   + Triggers Adobe Experience Cloud {#experience-triggers}
@@ -405,13 +405,13 @@ ht-degree: 97%
     + [Prise en main du connecteur Adobe Analytics](integrations/using/gs-aa.md)
     + [Approvisionnement du connecteur Adobe Analytics](integrations/using/adobe-analytics-provisioning.md)
   + Partage d’audiences {#audience-sharing}
-    + [Partage des audiences avec [!DNL Adobe Experience Cloud]](integrations/using/sharing-audiences-with-adobe-experience-cloud.md)
+    + [Partage des audiences avec [!DNL Adobe CX Enterprise]](integrations/using/sharing-audiences-with-adobe-experience-cloud.md)
     + [Envoi d’une requête à Adobe](integrations/using/submitting-request-to-adobe.md)
     + [Configuration de l’intégration des audiences partagées dans [!DNL Adobe Campaign]](integrations/using/configuring-shared-audiences-integration-in-adobe-campaign.md)
     + {hide-from-toc}[Résolution des problèmes](integrations/using/integrations-troubleshooting.md)
     + [Importation et exportation des audiences](integrations/using/importing-and-exporting-audiences.md)
   + Partage de ressources {#asset-sharing}
-    + [Partage de ressources avec [!DNL Adobe Experience Cloud]](integrations/using/sharing-assets-with-adobe-experience-cloud.md)
+    + [Partage de ressources avec [!DNL Adobe CX Enterprise]](integrations/using/sharing-assets-with-adobe-experience-cloud.md)
     + [Configuration de l’accès à [!DNL Assets]](integrations/using/configuring-access-to-assets.md)
     + [Insertion d’une ressource partagée](integrations/using/inserting-a-shared-asset.md)
   + Adobe Experience Manager {#adobe-experience-manager}
@@ -438,7 +438,7 @@ ht-degree: 97%
     + [Protection de la confidentialité des emails sur Apple iOS](technotes/using/apple-mail-app-privacy-protection.md)
     + [Mise à jour du certificat iOS](technotes/using/ios-certificate-update.md)
   + Migration vers Adobe Managed Services{#dc-migration}
-    + {hide-from-toc}[&#x200B; Migration vers le cloud public &#x200B;](technotes/using/dc-migration.md)
+    + {hide-from-toc}[Migration vers le cloud public](technotes/using/dc-migration.md)
     + {hide-from-toc}[FAQ](technotes/using/dc-migration-faq.md)
   + [Fonctions basées sur GCM](technotes/using/gcm-functions.md)
 + [Panneau de contrôle Campaign](https://experienceleague.adobe.com/docs/control-panel/using/control-panel-home.html?lang=fr)

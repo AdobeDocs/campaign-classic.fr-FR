@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Implementation
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 4ae19a379120bb39444c3e81392a7dbb0b6da3ba
+source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
 workflow-type: tm+mt
-source-wordcount: '194'
-ht-degree: 100%
+source-wordcount: '192'
+ht-degree: 95%
 ---
 # À propos des Adobe ID {#about-adobe-id}
 
@@ -45,7 +45,7 @@ Le système de gestion des identités (IMS) Adobe permet aux administrateurs de 
 
 Les utilisateurs et utilisatrices de Campaign peuvent se connecter à la console Adobe Campaign à l’aide de leur Adobe ID, plutôt que via l’[authentification native utilisateur/mot de passe](../../platform/using/access-management-operators.md). Cette implémentation présente les avantages suivants :
 
-* utilisation d&#39;un même identifiant pour toutes les solutions Experience Cloud
+* Le même ID peut être utilisé pour toutes les solutions [!DNL Adobe CX Enterprise].
 * mémorisation de la connexion lors de l&#39;utilisation d&#39;Adobe Campaign avec les différentes intégrations
 * politique de gestion des mots de passe plus sécurisée qu’avec le nom d’utilisateur/mot de passe natif.
 * utilisation de comptes de type Federated ID (fournisseur d&#39;identité externe)

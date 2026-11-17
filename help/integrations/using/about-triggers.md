@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
-workflow-type: ht
-source-wordcount: '411'
-ht-degree: 100%
+source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+workflow-type: tm+mt
+source-wordcount: '406'
+ht-degree: 89%
 ---
 # Utilisation des triggers Campaign et Experience Cloud{#about-adobe-experience-triggers}
 
@@ -64,13 +64,13 @@ Le processus [!DNL pipelined] est toujours en cours d’exécution sur le serveu
 
 ![](assets/triggers_2.png)
 
-Le processus [!DNL pipelined] se connecte à Experience Cloud à l’aide d’un service d’authentification et envoie une clé privée. Le service d’authentification renvoie un jeton. Le jeton est utilisé pour l’authentification lors de la récupération des événements.
+Le processus [!DNL pipelined] se connecte à [!DNL Adobe CX Enterprise] à l’aide d’un service d’authentification et envoie une clé privée. Le service d’authentification renvoie un jeton. Le jeton est utilisé pour l’authentification lors de la récupération des événements.
 
 ## Conditions préalables {#adobe-io-prerequisites}
 
 Avant de commencer cette implémentation, vérifiez que vous disposez des éléments suivants :
 
-* un **identifiant d’organisation** valide : l’identifiant de l’organisation est l’identifiant unique dans Adobe Experience Cloud. Il est utilisé, entre autres, pour le service VisitorID et l’authentification unique (SSO) de l’IMS. [En savoir plus](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=fr)
+* un **identifiant d’organisation** valide : l’identifiant de l’organisation est l’identifiant unique dans le [!DNL CX Enterprise], utilisé par exemple pour le service VisitorID et l’authentification unique (SSO) IMS. [En savoir plus](https://experienceleague.adobe.com/docs/core-services/interface/administration/organizations.html?lang=fr)
 * Un **accès développeur** à votre organisation. La personne en charge de l’administration système de l’organisation doit suivre la procédure **Ajouter des développeurs à un profil de produit unique** présentée [dans cette page](https://helpx.adobe.com/fr/enterprise/using/manage-developers.html) pour fournir aux développeurs l’accès au profil du produit `Analytics - {tenantID}` Adobe Analytics associé à Triggers.
 
 ## Étapes dʼimplémentation {#implement}
