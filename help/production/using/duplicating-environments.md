@@ -121,7 +121,7 @@ Vérifiez dans chaque fichier que le nombre d&#39;options/de comptes exportés e
 >
 >Le nombre de lignes à exporter dans un export de package est de 1 000 lignes. Si le nombre d’options ou de comptes externes est supérieur à 1 000, il faut procéder à plusieurs exports.
 > 
->Pour plus d’informations, consultez [cette section](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} (documentation de Campaign v8).
+>Pour plus d’informations, consultez [cette section](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} (documentation de Campaign v8).
 
 >[!NOTE]
 >
