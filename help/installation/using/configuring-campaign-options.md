@@ -38,8 +38,8 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
-workflow-type: ht
+source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
+workflow-type: tm+mt
 source-wordcount: '3901'
 ht-degree: 100%
 ---
@@ -202,7 +202,7 @@ Le nœud **[!UICONTROL Administration / Plateforme / Options]** vous permet de p
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsInmail_AllowlistEmails</span> <br /> </td> 
-   <td> Liste des adresses e-mail de transfert autorisées (à partir du module de traitement des e-mails entrants). Les adresses doivent être séparées par des virgules (ou * pour autoriser tout). Par exemple xyz@abc.com,pqr@abc.com.<br /> </td> 
+   <td> Liste des adresses e-mail de transfert autorisées (à partir du module de traitement des e-mails entrants). Les adresses doivent être séparées par des virgules (ou * pour autoriser tout). E.g. xyz@abc.com,pqr@abc.com.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsLine_AESKey</span> <br /> </td> 
@@ -771,11 +771,11 @@ Le nœud **[!UICONTROL Administration / Plateforme / Options]** vous permet de p
   </tr> 
   <tr> 
    <td> <span class="uicontrol">TNT_EdgeServer</span> <br /> </td> 
-   <td> Serveur Adobe Target utilisé pour l’intégration. Cette option est déjà sélectionnée par défaut. Cette valeur correspond au serveur de domaine Adobe Target, suivie de la valeur /m2. Par exemple : tt.omtrdc.net/m2.<br /> Voir <a href="../../integrations/using/configuring-the-integration-with-adobe-target.md">cette section</a>.<br /> </td> 
+   <td> Serveur Adobe Target utilisé pour l’intégration. Cette option est déjà sélectionnée par défaut. Cette valeur correspond au serveur de domaine Adobe Target, suivie de la valeur /m2. Par exemple : tt.omtrdc.net/m2.<br /> Voir <a href="../../integrations/using/other-v7-specificities.md#target">cette section</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">TNT_TenantName</span> <br /> </td> 
-   <td> Nom de l’organisation Adobe Target. Cette valeur correspond au nom du client Adobe Target.<br /> Voir <a href="../../integrations/using/configuring-the-integration-with-adobe-target.md">cette section</a>.<br /> </td> 
+   <td> Nom de l’organisation Adobe Target. Cette valeur correspond au nom du client Adobe Target.<br /> Voir <a href="../../integrations/using/other-v7-specificities.md#target">cette section</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">AAM_DataSourceId</span> <br /> </td> 

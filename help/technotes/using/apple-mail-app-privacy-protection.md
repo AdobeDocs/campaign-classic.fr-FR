@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 59d78c785d8984861fd537c2f64f82a7d2d77fbf
-workflow-type: ht
-source-wordcount: '2191'
-ht-degree: 100%
+source-git-commit: fb39324f398389f3fc5709856f4aee31d460e8f0
+workflow-type: tm+mt
+source-wordcount: '2222'
+ht-degree: 98%
 ---
 # Protection de la confidentialité des e-mails dans l’application Mail d’Apple
 
@@ -172,7 +172,7 @@ Cet exemple présente une implémentation personnalisée dans un seul workflow t
 >
 >Nous vous recommandons vivement de tester et de valider ce package dans un environnement hors production.
 
-Téléchargez et installez l’[exemple de package](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml). [En savoir plus](../../platform/using/working-with-data-packages.md#importing-packages).
+Téléchargez et installez l’[exemple de package](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml). [En savoir plus](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} (documentation de Campaign v8).
 
 Après avoir installé le package, vous pouvez accéder au workflow à partir du dossier contenant les workflows techniques d’usine de votre instance :
 
@@ -369,11 +369,11 @@ Pour toutes ces raisons, il est vivement recommandé d’exporter ces données d
 
 #### Comment conserver les données de tracking ?
 
-Pour conserver les données de tracking, vous devez les exporter depuis Adobe Campaign pour les transférer vers votre système d’informations. [En savoir plus](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/data/import){target="_blank"} (documentation de Campaign v8).
+Pour conserver les données de tracking, vous devez les exporter depuis Adobe Campaign pour les transférer vers votre système d’informations. [En savoir plus](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentation de Campaign v8).
 
 >[!IMPORTANT]
 >
->L’exemple suivant se concentre sur le schéma `nms:Recipient` d’usine, qui est le schéma de profil par défaut. Si vous utilisez d’autres mappings de ciblage personnalisés associés à des profils personnalisés, nous vous recommandons d’étendre cette stratégie d’exportation à toutes les tables de logs personnalisées. [En savoir plus](../../configuration/using/target-mapping.md).
+>L’exemple suivant se concentre sur le schéma `nms:Recipient` d’usine, qui est le schéma de profil par défaut. Si vous utilisez d’autres mappings de ciblage personnalisés associés à des profils personnalisés, nous vous recommandons d’étendre cette stratégie d’exportation à toutes les tables de logs personnalisées. [En savoir plus](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (documentation de Campaign v8).
 
 ##### Principe
 
