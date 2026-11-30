@@ -32,12 +32,12 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 59d78c785d8984861fd537c2f64f82a7d2d77fbf
-workflow-type: ht
-source-wordcount: '809'
-ht-degree: 100%
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
+workflow-type: tm+mt
+source-wordcount: '811'
+ht-degree: 98%
 ---
-# Mettre à jour des données{#updating-data}
+# Mise à jour de données{#updating-data}
 
 >[!NOTE]
 >
@@ -118,7 +118,7 @@ Le contenu d’une liste peut être exporté. Pour configurer et exécuter l’e
 
    ![](assets/s_ncs_user_export_list_start.png)
 
-   Pour en savoir plus sur la configuration de l’assistant d’export, consultez [cette section](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/data/import){target="_blank"} (documentation de Campaign v8).
+   Pour en savoir plus sur la configuration de l’assistant d’export, consultez [cette section](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentation de Campaign v8).
 
 ## S’abonner à un service {#subscribing-to-a-service}
 
@@ -142,7 +142,7 @@ Dans la plupart des cas, les destinataires s’abonnent à une newsletter par le
 
    ![](assets/s_ncs_user_selection_subscribe_service_3.png)
 
-La section supérieure de la fenêtre vous permet de su l&#39;exécution. Le bouton **[!UICONTROL Arrêter]** vous permet d’arrêter le traitement. Les destinataires ayant déjà été traités seront toutefois abonnés.
+La section supérieure de la fenêtre vous permet de surveiller l&#39;exécution. Le bouton **[!UICONTROL Arrêter]** vous permet d’arrêter le traitement. Les destinataires ayant déjà été traités seront toutefois abonnés.
 
 Si vous décochez l&#39;option **[!UICONTROL Ne pas conserver trace de ce traitement dans la base de données]** vous pouvez sélectionner (ou créer) le dossier d&#39;exécution où seront stockées les informations relatives à ce traitement.
 
