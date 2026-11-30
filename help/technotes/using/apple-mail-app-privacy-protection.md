@@ -172,7 +172,7 @@ Cet exemple présente une implémentation personnalisée dans un seul workflow t
 >
 >Nous vous recommandons vivement de tester et de valider ce package dans un environnement hors production.
 
-Téléchargez et installez l’[exemple de package](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml). [En savoir plus](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} (documentation de Campaign v8).
+Téléchargez et installez l’[exemple de package](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml). [En savoir plus](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} (documentation de Campaign v8).
 
 Après avoir installé le package, vous pouvez accéder au workflow à partir du dossier contenant les workflows techniques d’usine de votre instance :
 

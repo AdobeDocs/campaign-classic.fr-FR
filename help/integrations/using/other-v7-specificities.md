@@ -97,7 +97,7 @@ Les ressources partagées depuis Adobe Experience Cloud peuvent être utilisé
 
      ![](assets/dam_insert_image_standard.png)
 
-   * Si vous utilisez le [mode d’édition avancé](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"} (documentation de Campaign v8) (DCE), accédez à un bloc d’image, puis, via le menu contextuel, sélectionnez **[!UICONTROL Sélectionner une ressource partagée]**.
+   * Si vous utilisez le [mode d’édition avancé](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"} (documentation de Campaign v8) (DCE), accédez à un bloc d’image, puis, via le menu contextuel, sélectionnez **[!UICONTROL Sélectionner une ressource partagée]**.
 
      ![](assets/dam_insert_image_dce.png)
 
@@ -148,7 +148,7 @@ Pour configurer cette intégration dans Adobe Campaign, procédez comme suit :
 
 ## Partage d’audiences {#audience-sharing}
 
-Pour plus d’informations sur l’utilisation de cette fonctionnalité, consultez la [documentation de Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}.
+Pour plus d’informations sur l’utilisation de cette fonctionnalité, consultez la [documentation de Campaign v8](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}.
 
 Voici les spécificités des déploiements on-premise et hybrides :
 

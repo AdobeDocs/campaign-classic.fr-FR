@@ -47,11 +47,11 @@ Adobe Campaign propose une table des destinataires intégrée à laquelle sont l
 >
 >Dans le cadre de la transition de Campaign v7 vers v8, la documentation de Campaign Classic a été rationalisé et réorganisé. Les fonctionnalités communes sont désormais disponibles exclusivement dans le jeu de documentation de Campaign v8. Cette page répertorie les pages qui décrivent comment utiliser une table de destinataires personnalisée.
 >
->[![Image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
+>[![Image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
 
 ## Utiliser une table des destinataires personnalisée dans la documentation de Campaign v8 {#v8-documentation}
 
-* [Utilisez une table des destinataires personnalisée](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} (documentation de Campaign v8) : principes, avantages, recommandations et limites.
+* [Utilisez une table des destinataires personnalisée](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} (documentation de Campaign v8) : principes, avantages, recommandations et limites.
 * [Caractéristiques du schéma](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"} (documentation de Campaign v8) : schémas requis pour une table de destinataires personnalisée.
 * [Mapping de ciblage](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (documentation de Campaign v8) : créez les schémas liés à la table personnalisée et au mapping de ciblage.
 * [Configuration de l’interface](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"} (documentation de Campaign v8) : configurez la console pour qu’elle fonctionne avec la table personnalisée.
