@@ -41,9 +41,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fb39324f398389f3fc5709856f4aee31d460e8f0
+source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
-source-wordcount: '2222'
+source-wordcount: '2232'
 ht-degree: 98%
 ---
 # Protection de la confidentialité des e-mails dans l’application Mail d’Apple
@@ -172,7 +172,7 @@ Cet exemple présente une implémentation personnalisée dans un seul workflow t
 >
 >Nous vous recommandons vivement de tester et de valider ce package dans un environnement hors production.
 
-Téléchargez et installez l’[exemple de package](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml). [En savoir plus](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} (documentation de Campaign v8).
+Téléchargez et installez l’[exemple de package](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml). [En savoir plus](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} (documentation de Campaign v8).
 
 Après avoir installé le package, vous pouvez accéder au workflow à partir du dossier contenant les workflows techniques d’usine de votre instance :
 
@@ -360,7 +360,7 @@ Nous vous recommandons vivement de conserver ces données, et ce, pour diverses 
 
 * Ces données sont conservées par Adobe Campaign pendant une période limitée. La période de rétention varie en fonction de la configuration de votre instance.
 
-  Vérifiez la configuration de votre instance. [En savoir plus](../../platform/using/privacy-management.md#data-retention).
+  Vérifiez la configuration de votre instance. [En savoir plus](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#consent){target="_blank"}.
 
 * En dépit des modifications récentes effectuées par Apple, vous pouvez utiliser les données de tracking pour ajouter une énorme valeur afin de stimuler l’engagement de votre audience.
 * Il est possible qu’Apple apporte des modifications supplémentaires à son application Mail native et à sa fonctionnalité de protection de la confidentialité dans Mail.
