@@ -3,7 +3,6 @@ product: campaign
 title: À propos des intégrations de Campaign
 description: Utilisez d'autres solutions Adobe et combinez leurs différentes fonctionnalités avec Campaign.
 feature: Overview
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 audience: integrations
 content-type: reference
 level: Intermediate, Experienced
@@ -39,10 +38,10 @@ level_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
+source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
-source-wordcount: '794'
-ht-degree: 64%
+source-wordcount: '925'
+ht-degree: 58%
 ---
 # Commencer avec les intégrations Adobe Campaign {#about-campaign-integrations}
 
@@ -56,7 +55,7 @@ La liste complète des solutions et des applications Adobe pouvant être intégr
 >
 >Dans le cadre de la transition de Campaign v7 vers v8, la documentation de Campaign Classic a été rationalisé et réorganisé. Les fonctionnalités communes sont désormais disponibles exclusivement dans le jeu de documentation de Campaign v8. Pour en savoir plus sur la connexion de Campaign à vos solutions, consultez la [documentation de Campaign v8](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/connect/integration){target=_blank}.
 >
->[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/connect/integration){target="_blank"}
+>[![Image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/connect/integration){target="_blank"}
 
 >[!CAUTION]
 >
@@ -81,7 +80,48 @@ L&#39;identifiant sera ensuite reconnu par les autres [!DNL CX Enterprise] solut
 
 ## [!DNL CX Enterprise] intégrations {#experience-cloud-integrations}
 
-Le tableau suivant donne accès à la documentation disponible sur l&#39;intégration [!DNL CX Enterprise].
+Les tableaux suivants donnent accès à la documentation disponible sur l&#39;intégration [!DNL CX Enterprise].
+
+### Intégrations communes aux v7 et v8 {#v8-documentation}
+
+Ces intégrations sont communes à Campaign v7 et v8. Ils ne sont documentés que dans la documentation de Campaign v8. Les informations qui s’appliquent uniquement aux déploiements on-premise et hybrides sont disponibles dans les pages liées dans le tableau.
+
+<table> 
+ <thead> 
+  <tr> 
+   <th> Solutions et applications<br /> </th> 
+   <th> Cas pratiques<br /> </th> 
+  </tr> 
+ </thead> 
+ <tbody> 
+  <tr> 
+   <td> <strong>Adobe Experience Manager</strong><br /> </td> 
+   <td> Configurez cette intégration pour créer des contenus d’e-mails ou des formulaires mappés à la base de données d’Adobe Campaign directement dans <strong>Adobe Experience Manager</strong>.<br /> <p><a href="https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/connect/ac-aem" target="_blank">En savoir plus</a> sur l'intégration Adobe Campaign - Adobe Experience Manager. Consultez également les <a href="other-v7-specificities.md#aem">informations spécifiques aux environnements on-premise et hybrides</a>.</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>Adobe Target</strong><br /> </td> 
+   <td> Configurez cette intégration pour insérer des images calculées dynamiquement par <strong>Adobe Target</strong> au moment de l’ouverture d’un e-mail créé et envoyé via Adobe Campaign.<br /> <p><a href="https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/connect/ac-at" target="_blank">En savoir plus</a> sur l’intégration Adobe Campaign - Adobe Target. Consultez également les <a href="other-v7-specificities.md#target">informations spécifiques aux environnements on-premise et hybrides</a>.</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>Adobe Audience Manager</strong><br /> </td> 
+   <td> Configurez cette intégration pour partager des audiences entre les solutions et applications CX Enterprise que vous utilisez.<br /> <p><a href="https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">En savoir plus</a> sur les intégrations Adobe Campaign - Adobe Audience Manager. Consultez également les <a href="other-v7-specificities.md#audience-sharing">informations spécifiques aux environnements on-premise et hybrides</a>.</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>Assets</strong><br /> </td> 
+   <td> Configurez cette intégration pour insérer des ressources de votre bibliothèque CX Enterprise dans les e-mails et les landing pages créés dans Adobe Campaign.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">En savoir plus</a> sur l'intégration Adobe Campaign - Assets. Consultez également les <a href="other-v7-specificities.md#assets">informations spécifiques aux environnements on-premise et hybrides</a>.</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>AEM Assets</strong><br /> </td> 
+   <td> Configurez cette intégration pour insérer des ressources issues de votre bibliothèque <strong>AEM Assets</strong> dans des e-mails et des landing pages créés dans Adobe Campaign.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">En savoir plus</a> sur l'intégration Adobe Campaign - AEM Assets. Consultez également les <a href="other-v7-specificities.md#assets">informations spécifiques aux environnements on-premise et hybrides</a>.</p><br /> </td> 
+  </tr> 
+  <tr> 
+   <td> <strong>Triggers Experience Cloud</strong><br /> </td> 
+   <td> Configurez l’intégration entre <strong>Adobe Experience Cloud Triggers</strong> et Adobe Campaign pour envoyer des e-mails personnalisés à vos clientes et à vos clients en réaction à des comportements spécifiques faisant l’objet d’un suivi sur votre site web à l’aide d’Adobe Analytics.<br /> <p><a href="https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">En savoir plus</a> sur l’intégration Adobe Campaign - Triggers Experience Cloud. Consultez également les <a href="other-v7-specificities.md#triggers">informations spécifiques aux environnements on-premise et hybrides</a>.</p><br /> </td> 
+  </tr> 
+ </tbody> 
+</table>
+
+### Intégrations V7 {#v7-documentation}
 
 <table> 
  <thead> 
@@ -98,30 +138,6 @@ Le tableau suivant donne accès à la documentation disponible sur l&#39;intégr
   <tr> 
    <td> <strong>Système de gestion des identités (IMS) Adobe - Adobe ID</strong><br /> </td> 
    <td> Configurez Adobe IMS pour vous connecter à Adobe Campaign avec le même Adobe ID que pour les autres solutions CX Enterprise.<br /> Une Adobe ID doit être utilisée pour se connecter afin d'utiliser certaines fonctionnalités liées aux intégrations CX Enterprise.<br /> <p><a href="../../integrations/using/about-adobe-id.md">En savoir plus</a> sur l'implémentation d'Adobe ID avec Adobe Campaign.</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>Adobe Experience Manager</strong><br /> </td> 
-   <td> Configurez cette intégration pour créer des contenus d’e-mails ou des formulaires mappés à la base de données d’Adobe Campaign directement dans <strong>Adobe Experience Manager</strong>.<br /> <p><a href="https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/connect/ac-aem" target="_blank">En savoir plus</a> (documentation de Campaign v8) sur l'intégration Adobe Campaign - Adobe Experience Manager.</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>Adobe Target</strong><br /> </td> 
-   <td> Configurez cette intégration pour insérer des images calculées dynamiquement par <strong>Adobe Target</strong> au moment de l’ouverture d’un e-mail créé et envoyé via Adobe Campaign.<br /> <p><a href="https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/connect/ac-at" target="_blank">En savoir plus</a> (documentation de Campaign v8) sur l'intégration Adobe Campaign - Adobe Target.</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td><strong>Adobe Audience Manager</strong><br /> </td> 
-   <td> Configurez cette intégration pour partager des audiences entre les solutions et applications CX Enterprise que vous utilisez.<br /> <p><a href="../../integrations/using/sharing-audiences-with-adobe-experience-cloud.md">En savoir plus</a> sur les intégrations Adobe Campaign - Adobe Audience Manager.</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>Assets</strong><br /> </td> 
-   <td> Configurez cette intégration pour insérer des ressources de votre bibliothèque CX Enterprise dans les e-mails et les landing pages créés dans Adobe Campaign.<br /> <p><a href="../../integrations/using/configuring-access-to-assets.md#integrating-with-experience-cloud-assets">En savoir plus</a> sur l’intégration Adobe Campaign - Assets.</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>AEM Assets</strong><br /> </td> 
-   <td> Configurez cette intégration pour insérer des ressources issues de votre bibliothèque <strong>AEM Assets</strong> dans des e-mails et des landing pages créés dans Adobe Campaign.<br /> <p><a href="../../integrations/using/configuring-access-to-assets.md#integrating-with-aem-assets">En savoir plus</a> sur l'intégration Adobe Campaign - AEM Assets.</p><br /> </td> 
-  </tr> 
-  <tr> 
-   <td> <strong>Triggers Experience Cloud</strong><br /> </td> 
-   <td> Configurez l’intégration entre <strong>Adobe Experience Cloud Triggers</strong> et Adobe Campaign pour envoyer des e-mails personnalisés à vos clientes et à vos clients en réaction à des comportements spécifiques faisant l’objet d’un suivi sur votre site web à l’aide d’Adobe Analytics.<br /> <p><a href="about-triggers.md">En savoir plus</a> sur l’intégration Adobe Campaign - Triggers Experience Cloud.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Connecteur Adobe Analytics</strong><br /> </td> 

@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
-workflow-type: ht
-source-wordcount: '1328'
-ht-degree: 100%
+source-git-commit: b465480b35e0fa38bee7a1760a05f984b46e9366
+workflow-type: tm+mt
+source-wordcount: '1342'
+ht-degree: 98%
 ---
 # Duplication d&#39;environnements{#duplicating-environments}
 
@@ -121,7 +121,7 @@ Vérifiez dans chaque fichier que le nombre d&#39;options/de comptes exportés e
 >
 >Le nombre de lignes à exporter dans un export de package est de 1 000 lignes. Si le nombre d’options ou de comptes externes est supérieur à 1 000, il faut procéder à plusieurs exports.
 > 
->Pour plus d’informations, consultez [cette section](../../platform/using/working-with-data-packages.md#exporting-packages).
+>Pour plus d’informations, consultez [cette section](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} (documentation de Campaign v8).
 
 >[!NOTE]
 >
