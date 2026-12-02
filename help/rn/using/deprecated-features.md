@@ -46,7 +46,7 @@ topic_v2:
 source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
 source-wordcount: '1846'
-ht-degree: 95%
+ht-degree: 98%
 ---
 # Fonctionnalités obsolètes et supprimées {#deprecated-and-removed-features}
 
@@ -86,7 +86,7 @@ Il est conseillé aux clients d’évaluer dans quelle mesure ils utilisent la f
 </tr>
 <tr>
  <td>Ancien SDK de Campaign (Neolane)</td>
- <td><p>Le SDK Campaign (Neolane) pour les applications mobiles est désormais obsolète. À la place, utilisez le SDK mobile Adobe Experience Platform en configurant l’extension Adobe Campaign dans l’interface utilisateur de collecte de données. Adobe Experience Platform Mobile SDK permet d’optimiser les solutions et services Adobe CX Enterprise dans vos applications mobiles. La configuration des SDK s’effectue dans l’interface utilisateur de collecte de données, qui offre des options de configuration flexibles et des intégrations extensibles basées sur des règles. Découvrez comment configurer le canal Applications mobiles dans la <a href="https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/push/push-settings">documentation de Campaign v8</a>.</p>
+ <td><p>Le SDK Campaign (Neolane) pour les applications mobiles est désormais obsolète. À la place, utilisez le SDK mobile Adobe Experience Platform en configurant l’extension Adobe Campaign dans l’interface utilisateur de collecte de données. Le SDK mobile Adobe Experience Platform permet d’optimiser les solutions et services Adobe CX Enterprise dans vos applications mobiles. La configuration des SDK s’effectue dans l’interface utilisateur de collecte de données, qui offre des options de configuration flexibles et des intégrations extensibles basées sur des règles. Découvrez comment configurer le canal Applications mobiles dans la <a href="https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/push/push-settings">documentation de Campaign v8</a>.</p>
 </td>
 </tr>
 <tr>
@@ -143,7 +143,7 @@ Cette section répertorie les fonctionnalités supprimées de Campaign Classic.
   </tr>
   <tr>
   <td>Domaine Demdex<br></td>
-  <td><p> À compter de la version 21.1.3 de Campaign, le domaine demdex utilisé pour importer et exporter des audiences vers Adobe CX Enterprise n'est plus disponible. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">En savoir plus</a> (documentation de Campaign v8)</p> 
+  <td><p> Depuis la version Campaign 21.1.3, le domaine demdex utilisé pour importer et exporter des audiences vers Adobe CX Enterprise n’est plus disponible. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">En savoir plus</a> (documentation de Campaign v8)</p> 
   </td>
   </tr>
    <tr> 
@@ -250,7 +250,7 @@ Depuis la version 19.1 du printemps, Adobe Campaign n’est plus compatible av
 
 Adobe ne prend pas en charge les moteurs de base de données ci-après, car ils ont été abandonnés par leur éditeur. Les clients utilisant ces versions doivent effectuer la mise à niveau vers la version la plus récente ou passer à une autre.
 
-Consultez la [matrice de compatibilité de Campaign &#x200B;](../../rn/using/compatibility-matrix.md) pour accéder à la liste des versions compatibles.
+Consultez la [matrice de compatibilité de Campaign ](../../rn/using/compatibility-matrix.md) pour accéder à la liste des versions compatibles.
 
 **FEDERATED DATA ACCESS (FDA)**
 
