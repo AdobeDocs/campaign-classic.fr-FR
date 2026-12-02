@@ -156,7 +156,7 @@ Pour inscrire des destinataires à un service d&#39;information, vous pouvez :
 * Abonnez automatiquement un ensemble de personnes destinataires à ce service. La liste des personnes destinataires peut provenir d’une opération de filtrage, d’un groupe, d’un dossier, d’un import ou d’une sélection manuelle directe à l’aide de la souris. Pour abonner ces destinataires, sélectionnez les profils et cliquez avec le bouton droit de la souris. Sélectionnez **[!UICONTROL Actions > Abonner la sélection à un service]**, puis sélectionnez le service concerné et lancez l&#39;opération.
 * Importez des destinataires et abonnez-les automatiquement à un service d’information. Pour cela, sélectionnez le service concerné dans la dernière étape de l’assistant d’import.
 
-  Pour en savoir plus, consultez [cette section](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentation de Campaign v8).
+  Pour en savoir plus, consultez [cette section](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentation de Campaign v8).
 
 * Utiliser un formulaire web pour que les destinataires puissent s&#39;abonner à un service.
 
