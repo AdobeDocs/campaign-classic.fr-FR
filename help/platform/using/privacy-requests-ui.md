@@ -41,9 +41,9 @@ topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
 source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '776'
-ht-degree: 94%
+ht-degree: 100%
 ---
 # Créer et gérer les demandes d’accès à des informations personnelles {#privacy-request-ui}
 
@@ -51,7 +51,7 @@ Cette section décrit comment créer des demandes d’accès et de suppression e
 
 >[!NOTE]
 >
->Dans le cadre de la transition de Campaign v7 vers v8, la documentation de Campaign Classic a été rationalisé et réorganisé. Les fonctionnalités communes sont désormais disponibles exclusivement dans le jeu de documentation de Campaign v8. Pour en savoir plus sur les tables recherchées lors du traitement des demandes d’accès à des informations personnelles, consultez la documentation de [Campaign v8](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/privacy/privacy#list-of-tables){target=_blank}.
+>Dans le cadre de la transition de Campaign v7 vers v8, la documentation de Campaign Classic a été rationalisé et réorganisé. Les fonctionnalités communes sont désormais disponibles exclusivement dans le jeu de documentation de Campaign v8. Pour en savoir plus sur les tables interrogées lors du traitement des demandes liées à la confidentialité, consultez la [documentation de Campaign v8](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/privacy/privacy#list-of-tables){target=_blank}.
 >
 >[![Image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/privacy/privacy#list-of-tables){target="_blank"}
 
@@ -78,7 +78,7 @@ Les workflows techniques d&#39;accès à des informations personnelles s&#39;ex�
 
 ![](assets/privacy-request-download.png)
 
-## Requêtes par lots via des workflows
+## Demandes par lots via des workflows
 
 >[!IMPORTANT]
 >

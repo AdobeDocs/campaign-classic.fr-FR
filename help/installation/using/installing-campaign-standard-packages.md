@@ -29,7 +29,7 @@ topic_v2:
 source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
 source-wordcount: '1503'
-ht-degree: 95%
+ht-degree: 99%
 ---
 # Installation des packages natifs de Campaign Classic{#installing-campaign-standard-packages}
 
@@ -218,12 +218,12 @@ Le tableau ci-après répertorie tous les packages natifs de Campaign.
   </tr> 
   <tr> 
    <td> Intégration AEM<br /> </td> 
-   <td> Permet de gérer le contenu de vos diffusions email ainsi que vos formulaires directement dans Adobe Experience Manager afin de bénéficier des fonctionnalités d’édition de contenu d’AEM et des capacités de diffusion d’Adobe Campaign. <a href="https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/connect/ac-aem" target="_blank">En savoir plus</a> (documentation de Campaign v8) <br /> </td> 
+   <td> Permet de gérer le contenu de vos diffusions e-mail ainsi que vos formulaires directement dans Adobe Experience Manager afin de bénéficier des fonctionnalités d’édition de contenu d’AEM et des capacités de diffusion d’Adobe Campaign. <a href="https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/connect/ac-aem" target="_blank">En savoir plus</a> (documentation de Campaign v8) <br /> </td> 
    <td> Marketing</td> 
   </tr> 
   <tr> 
    <td> Intégration des Audiences partagées Adobe Experience Cloud<br /> </td> 
-   <td> Permet d’échanger et de partager des audiences/segments avec les solutions et applications Adobe CX Enterprise. Nécessite IMS. <a href="https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">En savoir plus</a> (documentation de Campaign v8) <br /> </td> 
+   <td> Vous permet d’échanger et de partager des audiences/segments avec les solutions et les applications Adobe CX Enterprise. Nécessite IMS. <a href="https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">En savoir plus</a> (documentation de Campaign v8) <br /> </td> 
    <td> Marketing<br /> </td> 
   </tr> 
   <tr> 

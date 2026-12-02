@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Port et zones de sécurité Syslogd
+title: Zones de sécurité et port Syslogd
 description: Configuration
 feature: Monitoring, Configuration
 badge-v7-prem: label="On-premise/hybrid only" type="Caution" url="https://experienceleague.adobe.com/fr/docs/campaign-classic/using/installing-campaign-classic/architecture-and-hosting-models/hosting-models-lp/hosting-models" tooltip="Applies to on-premise and hybrid deployments only"
@@ -29,11 +29,11 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: fbeb3bb6f89cd0b03d1fb4551496f96eda0cbf10
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '193'
-ht-degree: 94%
+ht-degree: 100%
 ---
-# Port et zones de sécurité Syslogd{#configuration}
+# Zones de sécurité et port Syslogd{#configuration}
 
 
 

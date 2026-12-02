@@ -1,7 +1,7 @@
 ---
 product: campaign
-title: À propos de la mise à jour de Campaign
-description: À propos de la mise à jour de Campaign
+title: À propos des mises à jour de Campaign
+description: À propos des mises à jour de Campaign
 feature: Monitoring, Upgrade
 audience: production
 content-type: reference
@@ -24,11 +24,11 @@ subfeature_v2:
   - id: eff19c99-440a-4318-b319-444edc4d8d8f
     internal-label: Upgrade
 source-git-commit: 81e68b8bf551312dafc4a53ac4edc0f073cc5131
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '200'
-ht-degree: 95%
+ht-degree: 100%
 ---
-# À propos de la mise à jour de Campaign{#introduction}
+# À propos des mises à jour de Campaign{#introduction}
 
 
 

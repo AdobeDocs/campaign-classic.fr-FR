@@ -31,9 +31,9 @@ topic_v2:
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
     internal-label: Accessibility
 source-git-commit: 00c9aab788ae3d4fb600d08b9ab9604e3a14d7af
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '470'
-ht-degree: 93%
+ht-degree: 100%
 ---
 # Propriétés du rapport{#properties-of-the-report}
 
@@ -86,7 +86,7 @@ La langue d’édition correspond à la langue dans laquelle vous rédigez. Lors
 
 >[!NOTE]
 >
->Pour plus d’informations sur la localisation des pages web dans Campaign, consultez [cette section](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"} (documentation de Campaign v8).
+>Pour en savoir plus sur la localisation des pages web dans Campaign, consultez [cette section](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/content/web-forms/translating-a-web-form){target="_blank"} (documentation de Campaign v8).
 
 ## Personnalisation du rendu HTML {#personalizing-html-rendering}
 

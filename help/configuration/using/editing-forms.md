@@ -43,9 +43,9 @@ Les spécialistes marketing et les opérateurs utilisent des formulaires de sais
 >
 >Dans le cadre de la transition de Campaign v7 vers v8, la documentation de Campaign Classic a été rationalisé et réorganisé. Les fonctionnalités communes sont désormais disponibles exclusivement dans le jeu de documentation de Campaign v8. Pour savoir comment créer, modifier et valider des formulaires de saisie, reportez-vous à la documentation de Campaign v8.
 >
->[![Image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
+>[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
 
 ## Formulaires de saisie dans la documentation de Campaign v8 {#v8-documentation}
 
-* [Modifier les formulaires](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} (documentation de Campaign v8) : types de formulaires, images, créer un formulaire simple ou à plusieurs pages, modifier un formulaire d’usine et valider les formulaires.
+* [Modifier les formulaires](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} (documentation de Campaign v8) : types de formulaires, images, créer un formulaire simple ou à plusieurs pages, modifier un formulaire d’usine et valider les formulaires.
 * [Formulaires de saisie](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} (documentation de Campaign v8) : structure, mise en forme, conteneurs et contrôles des formulaires de saisie.

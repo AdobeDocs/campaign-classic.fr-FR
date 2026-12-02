@@ -29,9 +29,9 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
 source-git-commit: 00c9aab788ae3d4fb600d08b9ab9604e3a14d7af
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '294'
-ht-degree: 82%
+ht-degree: 100%
 ---
 # Définition d’un contenu conditionnel{#defining-a-conditional-content}
 
@@ -49,7 +49,7 @@ Pour rendre l&#39;affichage d&#39;une partie d&#39;un rapport conditionnel, vous
 
 Les conditions de visibilité peuvent dépendre par exemple du statut de l&#39;opérateur ou des éléments qu&#39;il a sélectionnés ou renseignés dans la page du rapport.
 
-Vous trouverez des exemples d’affichage conditionnel des éléments sur une page dans [cette section](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/content/web-forms/form-rendering#defining-fields-conditional-display){target="_blank"} (documentation de Campaign v8).
+Des exemples illustrant l’affichage conditionnel d’éléments sur une page sont présentés dans [cette section](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/content/web-forms/form-rendering#defining-fields-conditional-display){target="_blank"} (documentation de Campaign v8).
 
 Dans l&#39;exemple suivant, la condition d&#39;affichage dépend de la langue :
 

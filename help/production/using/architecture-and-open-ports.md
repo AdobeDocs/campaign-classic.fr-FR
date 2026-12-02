@@ -24,9 +24,9 @@ subfeature_v2:
   - id: e519a22f-a06a-42fc-9d09-d78a3ab2c434
     internal-label: Monitoring guidelines
 source-git-commit: fbeb3bb6f89cd0b03d1fb4551496f96eda0cbf10
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '192'
-ht-degree: 93%
+ht-degree: 100%
 ---
 # Architecture et ports ouverts{#general-architecture}
 

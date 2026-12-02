@@ -45,17 +45,17 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '336'
-ht-degree: 82%
+ht-degree: 100%
 ---
-# Rendu de la boîte de réception{#inbox-rendering}
+# Inbox rendering{#inbox-rendering}
 
-Adobe Campaign tire parti de la solution web de test d&#39;email [Litmus](https://litmus.com/email-testing) pour capturer les rendus d&#39;email et les rendre disponibles dans un rapport dédié.
+Adobe Campaign s’appuie sur la solution de test d’e-mails en ligne [Litmus](https://litmus.com/email-testing) pour capturer les rendus des e-mails et les rendre disponibles dans un rapport dédié.
 
 >[!NOTE]
 >
->Dans le cadre de la transition de Campaign v7 vers v8, la documentation de Campaign Classic a été rationalisé et réorganisé. Les fonctionnalités communes sont désormais disponibles exclusivement dans le jeu de documentation de Campaign v8. Pour en savoir plus sur l&#39;inbox rendering, consultez la documentation de [Campaign v8](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/deliverability-management/inbox-rendering){target=_blank}.
+>Dans le cadre de la transition de Campaign v7 vers v8, la documentation de Campaign Classic a été rationalisé et réorganisé. Les fonctionnalités communes sont désormais disponibles exclusivement dans le jeu de documentation de Campaign v8. Pour en savoir plus sur l’inbox rendering, consultez la [documentation de Campaign v8](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/deliverability-management/inbox-rendering){target=_blank}.
 >
 >[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/deliverability-management/inbox-rendering){target="_blank"}
 

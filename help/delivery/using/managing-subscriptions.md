@@ -41,7 +41,7 @@ topic_v2:
 source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '1259'
-ht-degree: 89%
+ht-degree: 99%
 ---
 # Gestion des abonnements{#managing-subscriptions}
 
@@ -66,7 +66,7 @@ Les opérations d&#39;abonnement/désabonnement aux services peuvent être réal
 
 >[!NOTE]
 >
->Un exemple de création d’un formulaire d’abonnement avec double opt-in est présenté dans [cette section](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/content/web-forms/use-cases-web-forms#create-a-subscription--form-with-double-opt-in){target="_blank"} (documentation de Campaign v8).
+>Un exemple de création d’un formulaire d’abonnement avec double opt-in est présenté dans [cette section](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/content/web-forms/use-cases-web-forms#create-a-subscription--form-with-double-opt-in){target="_blank"} (documentation de Campaign v8).
 
 ## Créer un service d&#39;information {#creating-an-information-service}
 
@@ -156,17 +156,17 @@ Pour inscrire des destinataires à un service d&#39;information, vous pouvez :
 * Abonnez automatiquement un ensemble de personnes destinataires à ce service. La liste des personnes destinataires peut provenir d’une opération de filtrage, d’un groupe, d’un dossier, d’un import ou d’une sélection manuelle directe à l’aide de la souris. Pour abonner ces destinataires, sélectionnez les profils et cliquez avec le bouton droit de la souris. Sélectionnez **[!UICONTROL Actions > Abonner la sélection à un service]**, puis sélectionnez le service concerné et lancez l&#39;opération.
 * Importez des destinataires et abonnez-les automatiquement à un service d’information. Pour cela, sélectionnez le service concerné dans la dernière étape de l’assistant d’import.
 
-  Pour en savoir plus, consultez [cette section](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentation de Campaign v8).
+  Pour en savoir plus, consultez [cette section](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentation de Campaign v8).
 
 * Utiliser un formulaire web pour que les destinataires puissent s&#39;abonner à un service.
 
   Pour en savoir plus, consultez [cette section](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/content/web-applications/about-web-applications){target="_blank"} (documentation de Campaign v8).
 
-* Créer un workflow de ciblage et utiliser une boîte de type **[!UICONTROL Service d&#39;inscriptions]**.
+* Créer un workflow de ciblage et utiliser une boîte de type **[!UICONTROL Service d&#39;inscription]**.
 
   ![](assets/s_ncs_user_subscribe_from_wf.png)
 
-  Les workflows et leur utilisation sont détaillés dans [cette section](https://experienceleague.adobe.com/fr/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"} (documentation de Campaign v8).
+  Les workflows et leur utilisation sont présentés dans [cette section](https://experienceleague.adobe.com/fr/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"} (documentation de Campaign v8).
 
 ### Désinscrire un destinataire d&#39;un service {#unsubscribing-a-recipient-from-a-service}
 
@@ -176,7 +176,7 @@ Les diffusions par e-mail doivent contenir un lien de désinscription, conformé
 
 Le lien de désinscription par défaut est inséré via le dernier bouton de la barre d’outils de l’éditeur de contenu fourni dans l’assistant de diffusion (voir [À propos de la personnalisation](about-personalization.md)). Lorsque le destinataire clique sur ce lien, le profil est ajouté à la liste bloquée (opt-out), ce qui signifie que ce destinataire ne sera plus ciblé par aucune action de diffusion.
 
-Les personnes destinataires peuvent toutefois choisir de se désinscrire d’un service sans se désinscrire de tous les services. Pour ce faire, vous pouvez utiliser un formulaire web (voir [cette section](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/content/web-forms/adding-fields-to-a-web-form#subscription-checkboxes){target="_blank"} (documentation de Campaign v8)) ou insérer un lien de désinscription personnalisé. Consultez la [documentation de Campaign v8](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html?lang=fr){target="_blank"}.
+Les personnes destinataires peuvent toutefois choisir de se désinscrire d’un service sans se désinscrire de tous les services. Pour ce faire, vous pouvez utiliser un formulaire web (voir [cette section](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/content/web-forms/adding-fields-to-a-web-form#subscription-checkboxes){target="_blank"} dans la documentation de Campaign v8) ou insérer un lien de désinscription personnalisé. Consultez la [documentation de Campaign v8](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html?lang=fr){target="_blank"}.
 
 Vous pouvez également désinscrire manuellement une personne destinataire à partir de son profil. Pour cela, cliquez sur l&#39;onglet **[!UICONTROL Abonnements]** du destinataire visé, sélectionnez le ou les services d&#39;information concernés et cliquez sur **[!UICONTROL Supprimer]**.
 

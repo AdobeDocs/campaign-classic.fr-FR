@@ -63,7 +63,7 @@ Les rubriques de confidentialité suivantes sont communes à Campaign v7 et v8. 
 
 * [Gestion de la confidentialité](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"} : règlements (RGPD, CCPA, PDPA, LGPD, CASL, VCDPA et CPA), droit d’accès et droit à l’oubli, gestion du consentement, conservation des données et gestion des droits.
 * [Données personnelles et personnes](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"} : rôles de contrôleur de données, de responsable du traitement des données et de titulaire de données.
-* [Droit d’opposition (opt-out) à la vente des informations personnelles (CCPA)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"} : stockez et suivez le droit d’opposition à la vente des données personnelles.
+* [Droit d’opposition (opt-out) à la vente des informations personnelles (CCPA)](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"} : stockez et suivez le droit d’opposition à la vente des données personnelles.
 * [Fonctionnalités de tracking](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"} : cookies, tracking des messages et tracking web.
 
 ## Confidentialité dans Campaign v7 {#v7-documentation}

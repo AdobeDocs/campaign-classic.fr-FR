@@ -11,7 +11,7 @@ nudge: false
 source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
 source-wordcount: '1217'
-ht-degree: 96%
+ht-degree: 99%
 ---
 
 # Documentation Adobe Campaign Classic v7 {#using}
@@ -48,7 +48,7 @@ ht-degree: 96%
       + [Création et gestion de groupes](platform/using/access-management-groups.md)
   + Connecteurs CRM {#connectors}
     + [Prise en main des connecteurs CRM](platform/using/crm-connectors.md)
-+ Installation et configuration {#installing-campaign-classic}
++ Installer et configurer {#installing-campaign-classic}
   + Principes d’architecture {#architecture-and-hosting-models}
     + [Architecture générale](installation/using/general-architecture.md)
     + Modèles d’hébergement{#hosting-models-lp}
@@ -151,7 +151,7 @@ ht-degree: 96%
     + {hide-from-toc}[Migrer une plateforme Microsoft Windows](migration/using/migrating-in-windows-for-adobe-campaign-7.md)
     + {hide-from-toc}[Migrer une plateforme Linux](migration/using/migrating-in-linux-for-adobe-campaign-v7.md)
   + {hide-from-toc}[Procédure de restauration](migration/using/about-rollback.md)
-+ Fonctionnement et surveillance {#monitoring-campaign-classic}
++ Exploitation et surveillance {#monitoring-campaign-classic}
   + Introduction {#introduction}
     + [Avant-propos](production/using/foreword.md)
     + [Architecture et ports ouverts](production/using/architecture-and-open-ports.md)
@@ -160,7 +160,7 @@ ht-degree: 96%
     + [Principe de configuration](production/using/configuration-principle.md)
     + [Principe de fonctionnement](production/using/operating-principle.md)
     + [Administration](production/using/administration.md)
-    + [Port et zones de sécurité Syslogd](production/using/syslogd-port-and-security-zones.md)
+    + [Zones de sécurité et port Syslogd](production/using/syslogd-port-and-security-zones.md)
     + [Fichiers de log](production/using/log-files.md)
     + [Surveillance des processus](production/using/monitoring-processes.md)
     + [Commandes usuelles](production/using/usual-commands.md)
@@ -170,7 +170,7 @@ ht-degree: 96%
     + [Duplication d&#39;environnements](production/using/duplicating-environments.md)
     + [Workflow de nettoyage de la base de données](production/using/database-cleanup-workflow.md)
   + Mettre à jour Adobe Campaign {#updating-adobe-campaign}
-    + [À propos de la mise à jour de Campaign](production/using/introduction.md)
+    + [À propos des mises à jour de Campaign](production/using/introduction.md)
     + [Exécution d’une mise à niveau de build](production/using/build-upgrade.md)
     + [Procédure de mise à niveau (On-Premise)](production/using/upgrading.md)
     + [Basculement vers Unicode](production/using/switching-to-unicode.md)
@@ -206,7 +206,7 @@ ht-degree: 96%
       + [Stack trace sous Linux](production/using/stack-trace-in-linux.md)
       + [Comportement des JSP](production/using/jsp-behavior.md)
       + [Localisation de la version de Tomcat](production/using/locate-tomcat-version.md)
-+ Développer et étendre {#configuring-campaign-classic}
++ Développement et extension {#configuring-campaign-classic}
   + [Packages de données](platform/using/working-with-data-packages.md)
   + Modèle de données {#data-model}
     + [Description du modèle de données](configuration/using/data-model-description.md)
@@ -369,7 +369,7 @@ ht-degree: 96%
     + [Configuration de l’accès au rapport](reporting/using/configuring-access-to-the-report.md)
     + [Agir sur les rapports](reporting/using/actions-on-reports.md)
   + [Concevoir des rapports avec des cubes](reporting/using/ac-cubes.md)
-+ Intégrer à [!DNL Adobe CX Enterprise] {#integrating-with-adobe-experience-cloud}
++ Intégration à [!DNL Adobe CX Enterprise] {#integrating-with-adobe-experience-cloud}
   + [Commencer avec les intégrations de Campaign](integrations/using/about-campaign-integrations.md)
   + [Créer votre compte technique Adobe](integrations/using/oauth-technical-account.md)
   + Sources et destinations Adobe Experience Platform {#aep-sources-destinations}

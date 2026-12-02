@@ -41,9 +41,9 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
 source-git-commit: fbeb3bb6f89cd0b03d1fb4551496f96eda0cbf10
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '123'
-ht-degree: 84%
+ht-degree: 100%
 ---
 # Résolution des problèmes{#troubleshooting}
 
@@ -60,4 +60,4 @@ Connecteur HTTP/2 : vous devez autoriser les communications à destination et e
 
 >[!NOTE]
 >
->Pour plus d&#39;informations sur les deux connecteurs, consultez la section [Configuration de l&#39;application mobile dans Adobe Campaign](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/push/push-settings){target="_blank"} (documentation de Campaign v8).
+>Pour plus d’informations sur les deux connecteurs, consultez la section [Configuration de l’application mobile dans Adobe Campaign](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/push/push-settings){target="_blank"} (documentation de Campaign v8).

@@ -26,9 +26,9 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: fbeb3bb6f89cd0b03d1fb4551496f96eda0cbf10
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '862'
-ht-degree: 98%
+ht-degree: 100%
 ---
 # Instructions de surveillance {#monitoring-guidelines}
 
@@ -65,7 +65,7 @@ Plusieurs méthodes automatiques sont disponibles. pour vous aider à surveiller
 
 **Journal d’audit**
 
-Le journal d’audit vous permet de visualiser l’historique complet des modifications liées aux options, workflows et schémas de votre instance. [Cliquez ici](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/analytics/audit-trail){target="_blank"} (documentation de Campaign v8) pour plus d’informations.
+Le journal d’audit vous permet de visualiser l’historique complet des modifications liées aux options, workflows et schémas de votre instance. [Cliquez ici](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/analytics/audit-trail){target="_blank"} (documentation de Campaign v8) pour plus d’informations.
 
 **Panneau de contrôle**
 
@@ -87,7 +87,7 @@ La carte thermique des workflows fournit une représentation visuelle de tous le
 
 **Journal d’audit**
 
-Le journal d’audit vous permet de visualiser toutes les modifications apportées aux workflows, ainsi que leur état actuel. [Cliquez ici](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/analytics/audit-trail){target="_blank"} (documentation de Campaign v8).
+Le journal d’audit vous permet de visualiser toutes les modifications apportées aux workflows, ainsi que leur état actuel. [Cliquez ici](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/analytics/audit-trail){target="_blank"} (documentation de Campaign v8).
 
 **Résolution des problèmes liés aux workflows**
 
