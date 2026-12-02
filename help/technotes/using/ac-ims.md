@@ -20,9 +20,9 @@ topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
 source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '476'
-ht-degree: 93%
+ht-degree: 100%
 ---
 # Migrer vers le système de gestion des identités (IMS) Adobe {#migrate-to-ims}
 
@@ -37,7 +37,7 @@ De plus, l’application cliente Adobe Campaign appelle désormais les API Campa
 
 ## Étapes de migration {#ims-steps}
 
-La migration vers [Adobe Identity Management System (IMS)](https://helpx.adobe.com/fr/enterprise/using/identity.html){target="_blank"} est un impératif de sécurité pour rendre vos environnements sécurisés et normalisés, car la plupart des autres solutions et applications [!DNL Adobe CX Enterprise] sont déjà sur IMS.
+La migration vers le [système de gestion des identités (IMS) Adobe](https://helpx.adobe.com/fr/enterprise/using/identity.html){target="_blank"} est un impératif de sécurité pour rendre vos environnements sécurisés et normalisés. En effet, la plupart des autres solutions et applications [!DNL Adobe CX Enterprise] sont déjà sur IMS.
 
 Adobe vous aide dans cet effort de migration. Vous trouverez le contexte détaillé et les instructions étape par étape dans les articles ci-dessous.
 

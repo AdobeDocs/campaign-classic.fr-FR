@@ -36,9 +36,9 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 source-git-commit: 8d0251fca564105652db7015893d93c5429e0c43
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1645'
-ht-degree: 98%
+ht-degree: 100%
 ---
 # Dernière version {#latest-release}
 
@@ -46,11 +46,11 @@ Cette page répertorie les nouvelles fonctionnalités, les améliorations et les
 
 ## Version 7.4.5 {#release-7-4-5}
 
-### Build 9421 {#build-9421}
+### Build 9421 {#build-9421}
 
 [!BADGE Disponibilité générale]{type=Positive url="https://experienceleague.adobe.com/docs/campaign-classic/using/release-notes/rn-overview.html?lang=fr#rn-statuses" tooltip="Disponibilité générale"}
 
-_18 Novembre 2026_
+_18 novembre 2026_
 
 #### Améliorations de la sécurité {#security-7-4-5-9421}
 
@@ -75,11 +75,11 @@ _15 octobre 2026_
 
 ## Version 7.4.4 {#release-7-4-4}
 
-### Build 9404 {#build-9404}
+### Build 9404 {#build-9404}
 
 [!BADGE Disponibilité générale]{type=Positive url="https://experienceleague.adobe.com/docs/campaign-classic/using/release-notes/rn-overview.html?lang=fr#rn-statuses" tooltip="Disponibilité générale"}
 
-_18 Novembre 2026_
+_18 novembre 2026_
 
 #### Améliorations de la sécurité {#security-7-4-4-9404}
 

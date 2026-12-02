@@ -24,15 +24,15 @@ topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
 source-git-commit: ca8baf1913cbc7f91cd34019dcaa5e499079e9e7
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '500'
-ht-degree: 92%
+ht-degree: 100%
 ---
 # Prise en main de la migration{#about-migration}
 
 >[!NOTE]
 >
->Ce guide couvre la migration de Campaign Classic v5 et v6 vers v7. Il n’est plus conservé et sert uniquement de référence. Pour mettre à jour une plateforme v7 vers un nouveau build, voir [Mise à niveau vers un nouveau build](../../production/using/upgrading.md).
+>Ce guide traite de la migration depuis Campaign Classic v5 et v6 vers la version v7. Il n’est plus mis à jour et est conservé uniquement à titre de référence. Pour mettre à jour une plateforme v7 vers un nouveau build, consultez la section [Upgrade vers un nouveau build](../../production/using/upgrading.md).
 
 
 

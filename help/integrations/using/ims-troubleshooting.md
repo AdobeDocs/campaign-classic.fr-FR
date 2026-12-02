@@ -34,9 +34,9 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
 source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '500'
-ht-degree: 86%
+ht-degree: 100%
 ---
 # Dépanner IMS{#ims-troubleshooting}
 
@@ -45,7 +45,7 @@ Les conseils de dépannage suivants aideront les clientes et clients **On-Premis
 
 >[!NOTE]
 >
->Dans le cadre de la transition de Campaign v7 vers v8, la documentation de Campaign Classic a été rationalisé et réorganisé. Les fonctionnalités communes sont désormais disponibles exclusivement dans le jeu de documentation de Campaign v8. Pour en savoir plus sur la connexion à Adobe ID et la résolution des problèmes de connexion, consultez la [documentation de Campaign v8](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/new/connect){target=_blank}.
+>Dans le cadre de la transition de Campaign v7 vers v8, la documentation de Campaign Classic a été rationalisé et réorganisé. Les fonctionnalités communes sont désormais disponibles exclusivement dans le jeu de documentation de Campaign v8. Pour en savoir plus sur la connexion avec un Adobe ID et la résolution des problèmes de connexion, consultez la [documentation de Campaign v8](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/new/connect){target=_blank}.
 >
 >[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/new/connect){target="_blank"}
 
@@ -62,9 +62,9 @@ Supprimez tout compte externe en double avec les mêmes paramètres.
 
 Si le compte externe possède un champ **Product Context**, vérifiez que sa valeur est définie sur : **dma_campaign_classic**
 
-Vérifiez que le contexte de votre produit est le même pour Campaign et [!DNL Adobe CX Enterprise].
+Assurez-vous que le contexte de votre produit est identique pour la campagne et pour [!DNL Adobe CX Enterprise].
 
-Par exemple, si le **contexte du produit** n’apparaît pas, le contexte du produit par défaut doit être **dma_campaign** dans Campaign et [!DNL CX Enterprise]. Si le champ **Product Context** apparaît, le contexte de produit par défaut doit être **dma_campaign_classic** dans Campaign et [!DNL CX Enterprise].
+Par exemple, si le **contexte du produit** n’apparaît pas, le contexte du produit par défaut doit être **dma_campaign**, aussi bien dans Campaign que dans [!DNL CX Enterprise]. Si le champ **Contexte du produit** s’affiche, le contexte du produit par défaut doit être **dma_campaign_classic**, aussi bien dans Campaign que dans [!DNL CX Enterprise].
 
 **[!UICONTROL URL du serveur IMS]**
 

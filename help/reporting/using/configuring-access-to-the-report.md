@@ -29,9 +29,9 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
 source-git-commit: 00c9aab788ae3d4fb600d08b9ab9604e3a14d7af
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '817'
-ht-degree: 95%
+ht-degree: 100%
 ---
 # Configuration de l’accès au rapport{#configuring-access-to-the-report}
 
@@ -141,7 +141,7 @@ Voir à ce sujet la section [Contexte d&#39;affichage des rapports](#report-disp
 
 Vous disposez également de paramètres qui vous permettent de contrôler les erreurs. Le paramètre **_uuid** est présent dans l&#39;URL du rapport. Vous pouvez lui adjoindre les paramètres **&amp;_preview** ou **&amp;_debug**.
 
-Pour en savoir plus sur ces paramètres, reportez-vous à la section **Définition des propriétés de formulaire web** du chapitre [Formulaires web](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/content/web-forms/about-web-forms){target="_blank"} (documentation de Campaign v8).
+Pour en savoir plus sur ces paramètres, consultez la section **Définition des propriétés des formulaires web** du chapitre [Formulaires web](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/content/web-forms/about-web-forms){target="_blank"} (documentation de Campaign v8).
 
 ## Publication du rapport {#publishing-the-report}
 

@@ -29,7 +29,7 @@ level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
 source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '264'
 ht-degree: 100%
 ---
@@ -50,7 +50,7 @@ Dans Adobe Campaign, la structure physique et logique des données véhiculées
 
 mais aussi la structure XML utilisée pour stocker les données :
 
-* Eléments et attributs
+* Éléments et attributs
 * la hiérarchie entre les éléments,
 * les types des éléments et des attributs,
 * Les valeurs par défaut
