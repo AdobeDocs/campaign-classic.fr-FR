@@ -143,7 +143,7 @@ Cette section répertorie les fonctionnalités supprimées de Campaign Classic.
   </tr>
   <tr>
   <td>Domaine Demdex<br></td>
-  <td><p> Depuis la version Campaign 21.1.3, le domaine demdex utilisé pour importer et exporter des audiences vers Adobe CX Enterprise n’est plus disponible. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">En savoir plus</a> (documentation de Campaign v8)</p> 
+  <td><p> Depuis la version Campaign 21.1.3, le domaine demdex utilisé pour importer et exporter des audiences vers Adobe CX Enterprise n’est plus disponible. <a href="https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">En savoir plus</a> (documentation de Campaign v8)</p> 
   </td>
   </tr>
    <tr> 

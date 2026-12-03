@@ -47,7 +47,7 @@ Adobe Campaign vous permet de produire des statistiques sur les données de votr
 * [rapports natifs](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/analytics/reports/ac-reports/built-in-reports){target="_blank"} : comment y accéder et [rapports globaux](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports){target="_blank"} et [rapports de diffusion](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/analytics/reports/ac-reports/delivery-reports){target="_blank"}.
 * [Bonnes pratiques relatives aux rapports](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/best-practices){target="_blank"} : analysez vos besoins et optimisez la conception de vos rapports.
 * [Analyser les populations](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/analyzing-populations/about-descriptive-analysis){target="_blank"} : créez des rapports d&#39;analyse descriptifs avec l&#39;assistant, gérez-les et utilisez-les.
-* [Créer de nouveaux rapports](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/custom-reports){target="_blank"} : étapes clés pour créer un rapport personnalisé, puis [créer un rapport](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report){target="_blank"}, collecter des données, des tableaux, des graphiques, la disposition, le contenu conditionnel, les fonctionnalités avancées, les propriétés, l’accès et les actions.
+* [Créer de nouveaux rapports](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/analytics/reports/custom-reports){target="_blank"} : étapes clés pour créer un rapport personnalisé, puis [créer un rapport](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report){target="_blank"}, collecter des données, des tableaux, des graphiques, la disposition, le contenu conditionnel, les fonctionnalités avancées, les propriétés, l’accès et les actions.
 * [Prise en main des cubes](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/analytics/reports/cubes/gs-cubes){target="_blank"} : créez des cubes et des indicateurs, et utilisez des tableaux croisés dynamiques pour explorer les données.
 
 ## Spécificités de reporting dans Campaign v7 {#v7-specificities}
@@ -71,7 +71,7 @@ Dans Campaign v7, le taux de **Succès** d&#39;une diffusion email évolue comme
 * Lorsque la reprise d’un rebond temporaire réussit, le taux ne change pas et le journal est **Envoyé**.
 * Lorsque la nouvelle tentative échoue, le taux diminue et le journal est **En échec**.
 
-Dans Campaign v8, le calcul est différent lorsque les commentaires par e-mail sont gérés par le service de retour d&#39;e-mail (EFS - Email Feedback Service). En savoir plus sur [L’actualisation des données et les taux de diffusion des e-mails](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/built-in-reports#data-freshness){target="_blank"}.
+Dans Campaign v8, le calcul est différent lorsque les commentaires par e-mail sont gérés par le service de retour d&#39;e-mail (EFS - Email Feedback Service). En savoir plus sur [L’actualisation des données et les taux de diffusion des e-mails](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/analytics/reports/ac-reports/built-in-reports#data-freshness){target="_blank"}.
 
 ### Actualisation des données {#data-freshness}
 

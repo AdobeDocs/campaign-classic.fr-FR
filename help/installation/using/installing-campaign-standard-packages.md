@@ -223,7 +223,7 @@ Le tableau ci-après répertorie tous les packages natifs de Campaign.
   </tr> 
   <tr> 
    <td> Intégration des Audiences partagées Adobe Experience Cloud<br /> </td> 
-   <td> Vous permet d’échanger et de partager des audiences/segments avec les solutions et les applications Adobe CX Enterprise. Nécessite IMS. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">En savoir plus</a> (documentation de Campaign v8) <br /> </td> 
+   <td> Vous permet d’échanger et de partager des audiences/segments avec les solutions et les applications Adobe CX Enterprise. Nécessite IMS. <a href="https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">En savoir plus</a> (documentation de Campaign v8) <br /> </td> 
    <td> Marketing<br /> </td> 
   </tr> 
   <tr> 
