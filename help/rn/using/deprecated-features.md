@@ -43,10 +43,10 @@ topic_v2:
     internal-label: Security
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1846'
-ht-degree: 98%
+source-wordcount: '1862'
+ht-degree: 97%
 ---
 # Fonctionnalités obsolètes et supprimées {#deprecated-and-removed-features}
 
@@ -135,7 +135,7 @@ Cette section répertorie les fonctionnalités supprimées de Campaign Classic.
   </td>
   </tr>
    <td>Reporting<br></td>
-   <td><p>Après la fin de vie de Flash Player d’Adobe, le rapport d’évaluation et le moteur de rendu des graphiques ne sont plus disponibles. <a href="../../reporting/using/creating-a-new-report.md">Apprenez-en davantage</a></p>
+   <td><p>Après la fin de vie de Flash Player d’Adobe, le rapport d’évaluation et le moteur de rendu des graphiques ne sont plus disponibles. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">Apprenez-en davantage</a></p>
   </tr>
   <tr>  
    <td>Canal Fax<br></td>

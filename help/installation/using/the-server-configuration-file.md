@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Optimization
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
-workflow-type: ht
-source-wordcount: '8113'
-ht-degree: 100%
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
+workflow-type: tm+mt
+source-wordcount: '8130'
+ht-degree: 99%
 ---
 # Le fichier de configuration du serveur{#the-server-configuration-file}
 
@@ -112,13 +112,13 @@ Voici les différents paramètres du nœud **authentication** :
    <td> longSessionTimeOutSec<br /> </td> 
    <td> Délai d’expiration des sessions longues en secondes.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 296 000<br /> </td> 
+   <td> 1296000<br /> </td> 
   </tr> 
   <tr> 
    <td> securityTimeOutSec<br /> </td> 
    <td> Délai d’expiration du jeton de sécurité en secondes.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 86 400<br /> </td> 
+   <td> 86400<br /> </td> 
   </tr> 
   <tr> 
    <td> sessionCacheSec<br /> </td> 
@@ -130,7 +130,7 @@ Voici les différents paramètres du nœud **authentication** :
    <td> sessionTimeOutSec<br /> </td> 
    <td> Délai d’expiration de session en secondes.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 86 400<br /> </td> 
+   <td> 86400<br /> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -554,7 +554,7 @@ Pour plus d’informations, consultez cette [section](../../installation/using/c
    <td> temporisation<br /> </td> 
    <td> Délai d’expiration en millisecondes pour une requête DNS.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 5 000<br /> </td> 
+   <td> 5000<br /> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -729,7 +729,7 @@ Voici les différents paramètres du nœud **IMS**. Il s&#39;agit de la configur
 
 Voici les différents paramètres du nœud **javaScript**. Il s’agit de la configuration de l’interpréteur JavaScript.
 
-Pour plus d’informations, consultez la [documentation sur le compte-rendu de performances](../../reporting/using/actions-on-reports.md#memory-allocation).
+Pour plus d’informations, consultez la [documentation sur le compte-rendu de performances](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}.
 
 <table> 
  <thead> 
@@ -826,7 +826,7 @@ Voici les différents paramètres du nœud **surveillance**. Il s’agit de la c
    <td> maxPreparationJobsSec<br /> </td> 
    <td> Durée maximale de préparation : durée en secondes au-delà de laquelle une action de diffusion ne doit plus être en préparation.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 3 600<br /> </td> 
+   <td> 3600<br /> </td> 
   </tr> 
   <tr> 
    <td> unixScript<br /> </td> 
@@ -861,13 +861,13 @@ Voici les différents paramètres du nœud **ooconv**. Il s’agit de la configu
    <td> maxConversions<br /> </td> 
    <td> Nombre maximum de conversions qu’un serveur OpenOffice est autorisé à effectuer. Au-delà de ce nombre, le serveur est redémarré.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 000<br /> </td> 
+   <td> 1000<br /> </td> 
   </tr> 
   <tr> 
    <td> maxServerIdleSec<br /> </td> 
    <td> Durée maximum d’inactivité du serveur OpenOffice avant arrêt.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 7 200<br /> </td> 
+   <td> 7200<br /> </td> 
   </tr> 
   <tr> 
    <td> portRange<br /> </td> 
@@ -1162,7 +1162,7 @@ Pour plus d&#39;informations, voir la section [Activer l&#39;archivage des email
    <td> compressBatchSize<br /> </td> 
    <td> Taille d’une archive compressée : nombre de fichiers max dans une archive compressée.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 10 000<br /> </td> 
+   <td> 10000<br /> </td> 
   </tr> 
   <tr> 
    <td> compressionFormat<br /> </td> 
@@ -1186,13 +1186,13 @@ Pour plus d&#39;informations, voir la section [Activer l&#39;archivage des email
    <td> maxProcessMemoryAlertMb<br /> </td> 
    <td> Alerte consommation mémoire : alerte pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 800<br /> </td> 
+   <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
    <td> Avertissement consommation mémoire : avertissement pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 600<br /> </td> 
+   <td> 1600<br /> </td> 
   </tr> 
   <tr> 
    <td> pollDelay<br /> </td> 
@@ -1329,13 +1329,13 @@ Voici les différents paramètres du nœud **inMail**. Il s’agit de la configu
    <td> maxProcessMemoryAlertMb<br /> </td> 
    <td> Alerte consommation mémoire : alerte pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 800<br /> </td> 
+   <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
    <td> Avertissement consommation mémoire : avertissement pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 600<br /> </td> 
+   <td> 1600<br /> </td> 
   </tr> 
   <tr> 
    <td> maxSessionTTLSec<br /> </td> 
@@ -1455,19 +1455,19 @@ Pour plus d&#39;informations, voir la section [Interaction - Mémoire tampon](..
    <td> maxProcessMemoryAlertMb<br /> </td> 
    <td> Alerte consommation mémoire : alerte pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 800<br /> </td> 
+   <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
    <td> Avertissement consommation mémoire : avertissement pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 600<br /> </td> 
+   <td> 1600<br /> </td> 
   </tr> 
   <tr> 
    <td> maxSharedEntries<br /> </td> 
    <td> Durée max. Nombre maximal d'événements stockés en mémoire partagée.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 25 000<br /> </td> 
+   <td> 25000<br /> </td> 
   </tr> 
   <tr> 
    <td> nextOffersSize<br /> </td> 
@@ -1574,19 +1574,19 @@ Voici les différents paramètres du nœud **mta**. Il s’agit de la configurat
    <td> maxMemoryMb<br /> </td> 
    <td> Taille maximum en méga-octets de la mémoire qu’un processus mta est autorisé à consommer. Au-delà de cette taille, le processus doit redémarrer afin de libérer la mémoire qu’il utilise.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 024<br /> </td> 
+   <td> 1024<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryAlertMb<br /> </td> 
    <td> Alerte consommation mémoire : alerte pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 800<br /> </td> 
+   <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
    <td> Avertissement consommation mémoire : avertissement pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 600<br /> </td> 
+   <td> 1600<br /> </td> 
   </tr> 
   <tr> 
    <td> minConnectionsToLog<br /> </td> 
@@ -1604,7 +1604,7 @@ Voici les différents paramètres du nœud **mta**. Il s’agit de la configurat
    <td> minMessagesToLog<br /> </td> 
    <td> Seuil de messages à prendre en compte. Les statistiques d’erreurs ne seront pas générées pour un chemin donné si le nombre total de messages envoyés sur la période spécifiée par errorPeriodSec est strictement inférieur à ce seuil.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 000<br /> </td> 
+   <td> 1000<br /> </td> 
   </tr> 
   <tr> 
    <td> notifRelay<br /> </td> 
@@ -1646,9 +1646,9 @@ Voici les différents paramètres du nœud **mta**. Il s’agit de la configurat
    <td> statServerAddress<br /> </td> 
    <td> Adresse du serveur des statistiques des diffusions, sous la forme 
     &lt;dns or ip&gt; 
-      <code>[</code>: 
+      <code>&lbrack;</code>: 
      &lt;port&gt; 
-       <code>]</code>. Voir 
+       <code>&rbrack;</code>. Voir 
       <a href="../../installation/using/email-deliverability.md#coordinates-of-the-statistics-server" target="_blank">Coordonnées du serveur de statistiques</a>. 
       <br /> 
      </td> 
@@ -1714,19 +1714,19 @@ Dans le nœud **cache**, configurez les paramètres suivants. Il s’agit de la 
    <td> maxPeriodSec<br /> </td> 
    <td> Recyclé après : période, exprimée en secondes, au-delà de laquelle le fichier est automatiquement supprimé du cache pour libérer de l’espace.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 244 800<br /> </td> 
+   <td> 244800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxSizeOnDiskMb<br /> </td> 
    <td> Taille maximum du cache (Mo).<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 024<br /> </td> 
+   <td> 1024<br /> </td> 
   </tr> 
   <tr> 
    <td> purgePeriodSec<br /> </td> 
    <td> Fréquence de purge : durée exprimée en secondes définissant la périodicité de réveil du mécanisme de purge du cache.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 3 600<br /> </td> 
+   <td> 3600<br /> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -1863,13 +1863,13 @@ Pour plus d&#39;informations, voir la section [Optimisation de l&#39;envoi d&#39
    <td> maxMsgPerChild<br /> </td> 
    <td> Nombre maximum de messages par serveur enfant. Chaque exemplaire enfant du MTA traite ce nombre de messages et meurt. Il est important de spécifier un nombre pour faire en sorte que la mémoire ou les fuites de ressources dans le MTA soient inoffensives (généralement quelques milliers). Bien qu’il n’existe pas de fuite connue dans le MTA, il peut s’en produire dans les feuilles de style XSL ou dans les codes JavaScript présents dans les messages.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 5 000 000<br /> </td> 
+   <td> 5000000<br /> </td> 
   </tr> 
   <tr> 
    <td> maxWaitingMessages<br /> </td> 
    <td> Messages en attente : nombre maximum de messages préparés en mémoire en attente de diffusion. <br /> </td> 
    <td> Long<br /> </td> 
-   <td> 2 000<br /> </td> 
+   <td> 2000<br /> </td> 
   </tr> 
   <tr> 
    <td> maxWorkingSetMb<br /> </td> 
@@ -1932,7 +1932,7 @@ Dans le nœud **mta > child > smtp**, configurez les paramètres suivants. Il 
    <td> maxSessionsPerChild<br /> </td> 
    <td> Nombre maximum de sessions SMTP par serveur enfant. Pour délivrer un message, le MTA initie une connexion SMTP vers le MTA destinataire. Le nombre maximum de sessions SMTP actives en même temps sur un serveur enfant est limité par cette valeur. En multipliant cette valeur à maxSpareServers, on obtient le nombre maximum de messages qui peuvent être délivrés en parallèle sur un serveur enfant.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 000<br /> </td> 
+   <td> 1000<br /> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -2145,25 +2145,25 @@ Voici les différents paramètres du nœud **pipelined**. Il s’agit de la conf
    <td> maxProcessMemoryAlertMb<br /> </td> 
    <td> Alerte consommation mémoire : alerte pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 800<br /> </td> 
+   <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
    <td> Avertissement consommation mémoire : avertissement pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 600<br /> </td> 
+   <td> 1600<br /> </td> 
   </tr> 
   <tr> 
    <td> monitorServerPort<br /> </td> 
    <td> Port du serveur de statut : port du serveur HTTP permettant d’interroger le statut du processus. Inactif si 0.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 7 781<br /> </td> 
+   <td> 7781<br /> </td> 
   </tr> 
   <tr> 
    <td> pointerFlushMessageCount<br /> </td> 
    <td> Le pointeur sera stocké en base à chaque fois que ce nombre de messages est traité.<br /> </td> 
    <td> <br /> </td> 
-   <td> 1 000<br /> </td> 
+   <td> 1000<br /> </td> 
   </tr> 
   <tr> 
    <td> pointerFlushPeriodSec<br /> </td> 
@@ -2428,13 +2428,13 @@ Voici les différents paramètres du nœud **sms**. Il s’agit de la configurat
    <td> maxProcessMemoryAlertMb<br /> </td> 
    <td> Alerte consommation mémoire : alerte pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 800<br /> </td> 
+   <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
    <td> Avertissement consommation mémoire : avertissement pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 600<br /> </td> 
+   <td> 1600<br /> </td> 
   </tr> 
   <tr> 
    <td> pollPeriod<br /> </td> 
@@ -2534,13 +2534,13 @@ Voici les différents paramètres du nœud **stat**. Il s’agit de la configura
    <td> maxProcessMemoryAlertMb<br /> </td> 
    <td> Alerte consommation mémoire : alerte pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 800<br /> </td> 
+   <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
    <td> Avertissement consommation mémoire : avertissement pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 600<br /> </td> 
+   <td> 1600<br /> </td> 
   </tr> 
   <tr> 
    <td> port<br /> </td> 
@@ -2611,13 +2611,13 @@ Voici les différents paramètres du nœud **syslogd**. Il s’agit de la config
    <td> maxProcessMemoryAlertMb<br /> </td> 
    <td> Alerte consommation mémoire : alerte pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 800<br /> </td> 
+   <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
    <td> Avertissement consommation mémoire : avertissement pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 600<br /> </td> 
+   <td> 1600<br /> </td> 
   </tr> 
   <tr> 
    <td> processRestartTime<br /> </td> 
@@ -2688,13 +2688,13 @@ Voici les différents paramètres du nœud **tracking**. Il s’agit de la confi
    <td> errorIgnorePeriod<br /> </td> 
    <td> Mise à jour des qualifications d’erreurs : durée maximum de désynchronisation des qualifications des erreurs.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 86 400<br /> </td> 
+   <td> 86400<br /> </td> 
   </tr> 
   <tr> 
    <td> indicatorsDuration<br /> </td> 
    <td> Calculer les indicateurs pendant : durée depuis la limite de validité d’une diffusion après laquelle les indicateurs consolidés ne sont plus calculés.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 2 592 000<br /> </td> 
+   <td> 2592000<br /> </td> 
   </tr> 
   <tr> 
    <td> initScript<br /> </td> 
@@ -2706,19 +2706,19 @@ Voici les différents paramètres du nœud **tracking**. Il s’agit de la confi
    <td> logCountPerRequest<br /> </td> 
    <td> Nombre de logs demandés par appel au serveur de tracking déporté.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 000<br /> </td> 
+   <td> 1000<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryAlertMb<br /> </td> 
    <td> Alerte consommation mémoire : alerte pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 800<br /> </td> 
+   <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
    <td> Avertissement consommation mémoire : avertissement pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 600<br /> </td> 
+   <td> 1600<br /> </td> 
   </tr> 
   <tr> 
    <td> phishbowlServiceAPIKey<br /> </td> 
@@ -2754,7 +2754,7 @@ Voici les différents paramètres du nœud **tracking**. Il s’agit de la confi
    <td> trackingIgnorePeriod<br /> </td> 
    <td> Mise à jour des indicateurs de tracking : durée maximum de désynchronisation des indicateurs de tracking.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 86 400<br /> </td> 
+   <td> 86400<br /> </td> 
   </tr> 
   <tr> 
    <td> userAgentCacheSize<br /> </td> 
@@ -2813,19 +2813,19 @@ Voici les différents paramètres du nœud **trackinglogd**. Il s’agit de la c
    <td> maxProcessMemoryAlertMb<br /> </td> 
    <td> Alerte consommation mémoire : alerte pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 800<br /> </td> 
+   <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
    <td> Avertissement consommation mémoire : avertissement pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 600<br /> </td> 
+   <td> 1600<br /> </td> 
   </tr> 
   <tr> 
    <td> maxSharedLogs<br /> </td> 
    <td> Nb max de logs : nombre maximum de logs stockés en mémoire partagée. Ne peut pas être inférieur à 10 000. <br /> </td> 
    <td> Long<br /> </td> 
-   <td> 25 000<br /> </td> 
+   <td> 25000<br /> </td> 
   </tr> 
   <tr> 
    <td> processRestartTime<br /> </td> 
@@ -2837,7 +2837,7 @@ Voici les différents paramètres du nœud **trackinglogd**. Il s’agit de la c
    <td> purgeLogsPeriod<br /> </td> 
    <td> Nb de logs avant purge : nombre de logs insérés avant de déclencher la purge des fichiers de logs. Ne peut pas être inférieur à 50 000.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 50 000<br /> </td> 
+   <td> 50000<br /> </td> 
   </tr> 
   <tr> 
    <td> runLevel<br /> </td> 
@@ -2928,13 +2928,13 @@ Pour plus d’informations, consultez cette [section](configuring-campaign-serve
    <td> maxProcessMemoryAlertMb<br /> </td> 
    <td> Alerte consommation mémoire : alerte pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 800<br /> </td> 
+   <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
    <td> Avertissement consommation mémoire : avertissement pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 600<br /> </td> 
+   <td> 1600<br /> </td> 
   </tr> 
   <tr> 
    <td> notifRelay<br /> </td> 
@@ -3066,7 +3066,7 @@ Voici les différents paramètres du nœud **web > jssp**. Il s’agit de la con
    <td> timeToLive<br /> </td> 
    <td> Nombre maximum de pages servies par un contexte JavaScript. <br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 000<br /> </td> 
+   <td> 1000<br /> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -3507,13 +3507,13 @@ Pour plus d&#39;informations, voir la section [Workflows en haute disponibilité
    <td> maxProcessMemoryAlertMb<br /> </td> 
    <td> Alerte consommation mémoire : alerte pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 800<br /> </td> 
+   <td> 1800<br /> </td> 
   </tr> 
   <tr> 
    <td> maxProcessMemoryWarningMb<br /> </td> 
    <td> Avertissement consommation mémoire : avertissement pour le niveau de RAM en Mo consommée par un processus donné.<br /> </td> 
    <td> Long<br /> </td> 
-   <td> 1 600<br /> </td> 
+   <td> 1600<br /> </td> 
   </tr> 
   <tr> 
    <td> notifRelay<br /> </td> 

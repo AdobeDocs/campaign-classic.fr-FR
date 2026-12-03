@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '934'
+source-wordcount: '935'
 ht-degree: 97%
 ---
 # Documentation de Campaign Classic v7 {#campaign-classic-documentation}
@@ -99,7 +99,7 @@ Pour renforcer la sécurité et le processus d’authentification, Adobe Campai
     <td>
       <img src="assets/do-not-localize/icon-configure.svg" width="35px">
       <br/>
-      <strong>Administrateurs et administratrices</strong><br/><a href="production/using/architecture-and-open-ports.md">Principes d’architecture</a> - <a href="production/using/syslogd-port-and-security-zones.md">Configurer Campaign</a> - <a href="platform/using/launching-adobe-campaign.md">Se connecter à Campaign</a> - <a href="installation/using/external-accounts.md">Se connecter à des systèmes externes</a> - <a href="platform/using/access-management.md">Autorisations</a> - <a href="platform/using/privacy-management.md">Confidentialité et consentement</a> - <a href="production/using/build-upgrade.md">Effectuer une mise à niveau de build</a> - <a href="delivery/using/about-deliverability.md">Délivrabilité</a>
+      <strong>Administrateurs et administratrices</strong><br/><a href="production/using/architecture-and-open-ports.md">Principes d’architecture</a> - <a href="production/using/syslogd-port-and-security-zones.md">Configurer Campaign</a> - <a href="platform/using/launching-adobe-campaign.md">Se connecter à Campaign</a> - <a href="installation/using/external-accounts.md">Se connecter à des systèmes externes</a> - <a href="platform/using/access-management.md">Autorisations</a> - <a href="platform/using/privacy-and-recommendations.md">Confidentialité et consentement</a> - <a href="production/using/build-upgrade.md">Effectuer une mise à niveau de build</a> - <a href="delivery/using/about-deliverability.md">Délivrabilité</a>
     </td>
     <td>
       <img src="assets/do-not-localize/icon-send.svg" width="35px">
