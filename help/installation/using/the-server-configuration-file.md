@@ -729,7 +729,7 @@ Voici les différents paramètres du nœud **IMS**. Il s&#39;agit de la configur
 
 Voici les différents paramètres du nœud **javaScript**. Il s’agit de la configuration de l’interpréteur JavaScript.
 
-Pour plus d’informations, consultez la [documentation sur le compte-rendu de performances](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}.
+Pour plus d’informations, consultez la [documentation sur le compte-rendu de performances](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}.
 
 <table> 
  <thead> 
