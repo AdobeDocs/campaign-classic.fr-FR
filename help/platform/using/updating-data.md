@@ -118,7 +118,7 @@ Le contenu d’une liste peut être exporté. Pour configurer et exécuter l’e
 
    ![](assets/s_ncs_user_export_list_start.png)
 
-   Pour en savoir plus sur la configuration de l’assistant d’export, consultez [cette section](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentation de Campaign v8).
+   Pour en savoir plus sur la configuration de l’assistant d’export, consultez [cette section](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentation de Campaign v8).
 
 ## S’abonner à un service {#subscribing-to-a-service}
 

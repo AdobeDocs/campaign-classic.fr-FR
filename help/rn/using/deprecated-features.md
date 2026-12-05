@@ -135,7 +135,7 @@ Cette section répertorie les fonctionnalités supprimées de Campaign Classic.
   </td>
   </tr>
    <td>Reporting<br></td>
-   <td><p>Après la fin de vie de Flash Player d’Adobe, le rapport d’évaluation et le moteur de rendu des graphiques ne sont plus disponibles. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">Apprenez-en davantage</a></p>
+   <td><p>Après la fin de vie de Flash Player d’Adobe, le rapport d’évaluation et le moteur de rendu des graphiques ne sont plus disponibles. <a href="https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">Apprenez-en davantage</a></p>
   </tr>
   <tr>  
    <td>Canal Fax<br></td>
