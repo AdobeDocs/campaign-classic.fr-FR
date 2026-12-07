@@ -1,6 +1,6 @@
 ---
 title: Mettre à jour l’interface de Campaign après la migration IMS
-description: En savoir plus sur les impacts de l’interface de migration d’Adobe Identity Management System
+description: En savoir plus sur les impacts de l’interface de migration du système de gestion des identités (IMS) Adobe.
 exl-id: 8b13fe4d-d8d3-43b3-bbe4-c8c5574f585a
 TQID: 'https://experienceleague.adobe.com/RkgX2M0BnO5pjgI7oAp7NlycXY551manwFHhcA1LMjw'
 product_v2:
@@ -24,7 +24,7 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: 3e213ecc670d5a3cb8299c092ccbb5303858327d
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '463'
 ht-degree: 100%
 ---
