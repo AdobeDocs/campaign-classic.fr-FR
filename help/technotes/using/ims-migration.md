@@ -35,7 +35,7 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1842'
 ht-degree: 100%
 ---
@@ -192,7 +192,7 @@ Vous devez maintenant mettre à jour les intégrations d’API qui effectuent de
 
 Pour plus d’informations sur les étapes d’intégration de l’API, reportez-vous aux exemples de code ci-dessous.
 
-Lors de l’utilisation de l’authentification Adobe Identity Management System (IMS), pour générer un fichier WSDL, vous devez ajouter l’autorisation : Bearer &lt;IMS_Technical_Token_Token> dans l’appel postman :
+Lors de l’utilisation de l’authentification du système de gestion des identités (IMS) Adobe, pour générer un fichier WSDL, vous devez ajouter l’autorisation : Bearer &lt;IMS_Technical_Token_Token> dans l’appel postman :
 
 ```
 curl --location --request POST 'https://<instance_url>/nl/jsp/schemawsdl.jsp?schema=nms:rtEvent' \--header 'Authorization: Bearer <Technical account access token>'
