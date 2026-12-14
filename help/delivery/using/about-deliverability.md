@@ -2,7 +2,6 @@
 product: campaign
 title: Prise en main de la délivrabilité dans Campaign
 description: Découvrez les bonnes pratiques en matière de délivrabilité
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 feature: Deliverability
 role: User
 exl-id: f301b34c-244c-4279-b23f-8224ea8eedbe
@@ -40,8 +39,8 @@ topic_v2:
     internal-label: Reporting
   - id: beb7a3c1-66ab-4786-b879-7621375b3c40
     internal-label: Email marketing
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: ht
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
 source-wordcount: '205'
 ht-degree: 100%
 ---

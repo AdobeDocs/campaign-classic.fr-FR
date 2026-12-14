@@ -45,8 +45,8 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 586c6688e2abd3b6e55389bd1fa219d2c596d07d
-workflow-type: ht
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
 source-wordcount: '1473'
 ht-degree: 100%
 ---
@@ -145,7 +145,7 @@ Les qualifications des rebonds dans la table **[!UICONTROL Qualification des log
 >
 >Le MTA amélioré qualifie le rebond SMTP et envoie cette qualification à Campaign sous la forme d’un code de retour mappé à un motif et à une qualification de rebond Campaign.
 
-Pour plus d’informations sur la qualification des rebonds, consultez [cette section](delivery-failures-quarantine.md#bounce-mail-qualification).
+Pour plus d’informations sur la qualification des rebonds, consultez [cette section](delivery-failures-quarantine.md#bounce-mail-qualification-management).
 
 ### Diffusion
 
@@ -182,11 +182,11 @@ Pour en savoir plus sur la signature DKIM, consultez le [Guide des bonnes pratiq
 
 Dans la vue **[!UICONTROL Résumé]** du [tableau de bord](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/monitor/delivery-dashboard){target="_blank"} d’une diffusion par e-mail, le pourcentage **[!UICONTROL Succès]** débute à 100 %, puis diminue progressivement tout au long de la [période de validité](communication-channels.md) de la diffusion, à mesure que les rebonds temporaires et définitifs font l’objet de rapports du MTA amélioré vers Campaign.
 
-En effet, tous les messages s’affichent comme **[!UICONTROL Envoyés]** dans les [logs d’envoi](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/monitor/delivery-dashboard#delivery-logs-and-history){target="_blank"} dès qu’ils sont correctement relayés de Campaign vers le MTA amélioré. Ils restent dans cet état à moins ou jusqu’à ce qu’un [rebond](delivery-failures-quarantine.md#delivery-failure-types-and-reasons) pour ce message soit communiqué de nouveau du MTA amélioré à Campaign.
+En effet, tous les messages s’affichent comme **[!UICONTROL Envoyés]** dans les [logs d’envoi](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/monitor/delivery-dashboard#delivery-logs-and-history){target="_blank"} dès qu’ils sont correctement relayés de Campaign vers le MTA amélioré. Ils restent dans cet état à moins ou jusqu’à ce qu’un [rebond](delivery-failures-quarantine.md#understanding-delivery-failures) pour ce message soit communiqué de nouveau du MTA amélioré à Campaign.
 
 Lorsque les messages hard bounce sont renvoyés du MTA amélioré, leur état passe de **[!UICONTROL Envoyés]** à **[!UICONTROL En échec]** et le pourcentage **[!UICONTROL Succès]** diminue en conséquence.
 
-Lorsque les messages soft bounce sont renvoyés du MTA amélioré, ils apparaissent toujours comme **[!UICONTROL Envoyés]** et le pourcentage **[!UICONTROL Succès]** n&#39;est pas encore mis à jour. L&#39;envoi des messages soft bounce fait ensuite l&#39;objet de [reprises](delivery-failures-quarantine.md#retries-after-a-delivery-temporary-failure) tout au long de la période de validité de la diffusion :
+Lorsque les messages soft bounce sont renvoyés du MTA amélioré, ils apparaissent toujours comme **[!UICONTROL Envoyés]** et le pourcentage **[!UICONTROL Succès]** n&#39;est pas encore mis à jour. L&#39;envoi des messages soft bounce fait ensuite l&#39;objet de [reprises](communication-channels.md) tout au long de la période de validité de la diffusion :
 
 * Si une reprise est effectuée avec succès avant la fin de la période de validité, l&#39;état du message reste **[!UICONTROL Envoyé]** et le pourcentage **[!UICONTROL Succès]** reste le même.
 

@@ -45,8 +45,8 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 586c6688e2abd3b6e55389bd1fa219d2c596d07d
-workflow-type: ht
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
 source-wordcount: '1023'
 ht-degree: 100%
 ---
@@ -82,7 +82,7 @@ Conseil : vérifiez la configuration relative à la gestion du trafic (affinit�
 
 Cette fonctionnalité est disponible via un package dédié dans Adobe Campaign. Pour l’utiliser, ce package doit être installé. Une fois linstallation terminée, redémarrez le serveur pour que le package soit pris en compte.
 
-* Pour les clients hébergés et hybrides, la **su de la délivrabilité** est configurée sur votre instance par l&#39;assistance technique et les consultants d&#39;Adobe. Pour plus d&#39;informations, contactez votre chargé de compte Adobe.
+* Pour les clients hébergés et hybrides, la **surveillance de la délivrabilité** est configurée sur votre instance par l&#39;assistance technique et les consultants d&#39;Adobe. Pour plus d&#39;informations, contactez votre chargé de compte Adobe.
 
 * Pour les installations on-premise, vous devez installer le package **[!UICONTROL Su de la délivrabilité (Email Deliverability)]** via le menu **[!UICONTROL Outils]** > **[!UICONTROL Avancé]** > **[!UICONTROL Import de package]**. Pour plus dʼinformations, consultez la section [Installation de packages standard Campaign Classic](../../installation/using/installing-campaign-standard-packages.md).
 
@@ -108,11 +108,11 @@ Dans Adobe Campaign Classic, la **su de la délivrabilité** est gérée par l
 
 #### Instructions de surveillance {#monitoring-guidelines}
 
-**Pour les installations on-premise**, voici quelques instructions supplémentaires pour l de la délivrabilité :
+**Pour les installations on-premise**, voici quelques instructions supplémentaires pour la surveillance de la délivrabilité :
 
 * Vérifiez régulièrement le [débit de diffusion](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#delivery-throughput){target="_blank"} (documentation de Campaign v8) pour l’ensemble de la plateforme afin de contrôler qu’il correspond à la configuration d’origine.
-* Vérifiez que les [reprises](delivery-failures-quarantine.md#retries-after-a-delivery-temporary-failure) sont paramétrées correctement (30 minutes pour la période des reprises et plus de 20 reprises) dans les modèles de diffusion.
-* Vérifiez régulièrement que la boîte des [emails rebonds](delivery-failures-quarantine.md#bounce-mail-management) est accessible et que le compte n’arrive pas à expiration.
+* Vérifiez que les [reprises](communication-channels.md) sont paramétrées correctement (30 minutes pour la période des reprises et plus de 20 reprises) dans les modèles de diffusion.
+* Vérifiez régulièrement que la boîte des [emails rebonds](delivery-failures-quarantine.md#bounce-mail-config) est accessible et que le compte n’arrive pas à expiration.
 * Vérifiez chaque débit de diffusion, accessible à partir du [tableau de bord de diffusion](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/monitor/delivery-dashboard){target="_blank"}, pour vous assurer qu’il correspond à la validité du contenu de la diffusion (par exemple, les ventes Flash doivent être diffusées en quelques minutes et non en plusieurs jours).
 * Lors de l’utilisation des vagues, vérifiez que chaque vague a le temps de se terminer avant le déclenchement de la suivante.
 * Vérifiez que le nombre d’erreurs et les nouvelles [mises en quarantaine](delivery-failures-quarantine.md) correspondent aux autres diffusions.
@@ -122,7 +122,7 @@ Dans Adobe Campaign Classic, la **su de la délivrabilité** est gérée par l
 
 Des actions spécifiques peuvent être effectuées lorsque vous rencontrez des problèmes avec les diffusions sur les **déploiements hybrides/on-premise** :
 
-* [Problèmes de délivrabilité](../../production/using/performance-and-throughput-issues.md#deliverability_issues)
+* [Problèmes de délivrabilité](../../production/using/performance-and-throughput-issues.md#deliverability-issues)
 * [Problèmes liés à l&#39;affichage des images](../../production/using/image-display-issues.md)
 * [Problèmes de performances des diffusions](delivery-performance-troubleshooting.md)
 * [Problèmes de fichiers temporaires](../../production/using/temporary-files.md) - *clients On-premise uniquement*

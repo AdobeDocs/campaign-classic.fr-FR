@@ -1,8 +1,7 @@
 ---
 product: campaign
-title: À propos des services et des abonnements
+title: Services et abonnements
 description: Prise en main des services et des abonnements dans Adobe Campaign
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 feature: Subscriptions
 role: User
 exl-id: eb72f19a-7669-4596-bf9b-8c0ce22b67bf
@@ -35,17 +34,35 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 3e213ecc670d5a3cb8299c092ccbb5303858327d
-workflow-type: ht
-source-wordcount: '159'
-ht-degree: 100%
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
+source-wordcount: '219'
+ht-degree: 46%
 ---
-# À propos des services et des abonnements{#about-services-and-subscriptions}
+# Services et abonnements{#about-services-and-subscriptions}
 
-Adobe Campaign permet de créer et d’administrer des services d’informations tels que des newsletters, ainsi que de gérer les abonnements à ces services. Plusieurs services peuvent être définis en parallèle, par exemple : des newsletters spécialisées pour certaines catégories de produits, certains thèmes ou des zones particulières d’un site Web, des abonnements à divers types de messages d’alerte et des notifications en temps réel. Pour plus d&#39;informations, consultez la section [Gestion des abonnements](managing-subscriptions.md).
-
-Vous pouvez également permettre aux personnes destinataires de votre diffusion de les partager avec les membres de leur réseau social ou professionnel. Pour ce faire, insérez les liens adéquats dans votre diffusion. Vous pouvez ensuite suivre ce processus de partage, ainsi que le nombre de visites sur les pages concernées. Pour plus d’informations, consultez [Marketing social et viral](viral-and-social-marketing.md).
+Adobe Campaign permet de créer et d’administrer des services d’informations tels que des newsletters, ainsi que de gérer les abonnements à ces services. Plusieurs services peuvent être définis en parallèle, par exemple : des newsletters spécialisées pour certaines catégories de produits, certains thèmes ou des zones particulières d’un site Web, des abonnements à divers types de messages d’alerte et des notifications en temps réel.
 
 >[!NOTE]
 >
->Cette fonctionnalité est fournie par défaut avec Adobe Campaign. L’application facultative Social Marketing vous permet de contacter votre clientèle et vos prospects par le biais de Facebook et X (anciennement Twitter).
+>Dans le cadre de la transition de Campaign v7 vers v8, la documentation de Campaign Classic a été rationalisé et réorganisé. Les fonctionnalités communes sont désormais disponibles exclusivement dans le jeu de documentation de Campaign v8.
+
+>[!BEGINTABS]
+
+>[!TAB Documentation sur les services et les abonnements]
+
+Pour en savoir plus sur les services et les abonnements, consultez la [documentation de Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}.
+
+
+[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
+
+
+>[!TAB Abonnements et partage]
+
+Découvrez comment gérer les services, les abonnements et le partage de vos diffusions **dans la documentation de Campaign v8** :
+
+* [Gérer les abonnements](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"} : créez et administrez des services d&#39;information et gérez les abonnements.
+* [Marketing viral et social](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"} : laissez les destinataires partager vos diffusions avec leur réseau et suivre le partage.
+
+
+>[!ENDTABS]

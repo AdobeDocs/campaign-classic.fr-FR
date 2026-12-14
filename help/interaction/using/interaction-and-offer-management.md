@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Interaction et la gestion des offres
+title: Commencer avec Interaction
 description: Découvrez comment envoyer les meilleures offres à vos contacts en fonction des règles d’éligibilité
 feature: Interaction, Offers
 exl-id: 62b8fdcd-8423-496c-8407-ab89a3a70721
@@ -22,14 +22,12 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77efa1dcdb82a478e93565e84099d568f6a5f5fe
-workflow-type: ht
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
+workflow-type: tm+mt
 source-wordcount: '545'
 ht-degree: 100%
 ---
-# Interaction et la gestion des offres{#interaction-and-offer-management}
-
-
+# Commencer avec Interaction{#interaction-and-offer-management}
 
 Interaction vous permet de répondre en temps réel lors d’une interaction avec une personne contact donnée (client ou cliente, ou cible) en lui faisant une ou plusieurs offres adaptées. Il peut s’agir, par exemple, de messages de communication simples, d’offres spéciales sur un ou plusieurs produits ou d’un service.
 

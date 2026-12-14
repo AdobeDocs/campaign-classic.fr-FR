@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: À propos de la table des destinataires personnalisée
+title: Utiliser un tableau des destinataires personnalisé
 description: À propos de la table des destinataires personnalisée
 feature: Configuration, Custom Resources
 role: User, Developer
@@ -33,13 +33,13 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
-source-wordcount: '374'
+source-wordcount: '375'
 ht-degree: 12%
 ---
 
-# Utilisation d’une table des destinataires personnalisée{#about-custom-recipient-table}
+# Utiliser un tableau des destinataires personnalisé{#about-custom-recipient-table}
 
 Adobe Campaign propose une table des destinataires intégrée à laquelle sont liés les fonctions et processus prêts à l&#39;emploi. Si cette table ne correspond pas à votre modèle de données, vous pouvez utiliser une table des destinataires personnalisée (ou externe), qui permet à Campaign de traiter les données d&#39;une base de données externe sous la forme d&#39;un ensemble de profils pour les diffusions.
 
@@ -47,7 +47,7 @@ Adobe Campaign propose une table des destinataires intégrée à laquelle sont l
 >
 >Dans le cadre de la transition de Campaign v7 vers v8, la documentation de Campaign Classic a été rationalisé et réorganisé. Les fonctionnalités communes sont désormais disponibles exclusivement dans le jeu de documentation de Campaign v8. Cette page répertorie les pages qui décrivent comment utiliser une table de destinataires personnalisée.
 >
->[![Image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
+>[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
 
 ## Utiliser une table des destinataires personnalisée dans la documentation de Campaign v8 {#v8-documentation}
 

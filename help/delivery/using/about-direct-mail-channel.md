@@ -37,10 +37,10 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: ht
-source-wordcount: '388'
-ht-degree: 100%
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
+source-wordcount: '368'
+ht-degree: 89%
 ---
 # À propos du canal Publipostage direct{#about-direct-mail-channel}
 
@@ -67,15 +67,15 @@ Pour en savoir plus sur le canal courrier, consultez la [documentation de Campai
 Découvrez les étapes clés de la création d’une diffusion e-mail et de la définition d’une audience dans la **documentation de Campaign v8** :
 
 * [Créer une diffusion par courrier](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=fr#creating-a-direct-mail-delivery){target="_blank"} : découvrez les différentes étapes nécessaires à la création d’une diffusion par courrier.
-* [Définir l’audience pour le courrier](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=fr#creating-a-direct-mail-delivery#defining-the-direct-mail-audience){target="_blank"} : découvrez comment définir l’audience de votre diffusion par courrier en identifiant les profils ciblés.
-* [Définir le contenu du courrier](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=fr#creating-a-direct-mail-delivery#defining-the-direct-mail-content){target="_blank"} : découvrez comment définir le contenu de votre diffusion par courrier, y compris les éléments de personnalisation et les champs de données.
+* [Définir l’audience pour le courrier](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=fr#defining-the-direct-mail-audience){target="_blank"} : découvrez comment définir l’audience de votre diffusion par courrier en identifiant les profils ciblés.
+* [Définir le contenu du courrier](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=fr#defining-the-direct-mail-content){target="_blank"} : découvrez comment définir le contenu de votre diffusion par courrier, y compris les éléments de personnalisation et les champs de données.
 
 >[!TAB Validation et envoi du courrier]
 
 Consultez les pages suivantes de la **documentation de Campaign v8** pour découvrir comment valider et envoyer votre diffusion par courrier :
 
-* [Valider la diffusion](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=fr#creating-a-direct-mail-delivery#validating){target="_blank"} : découvrez comment vérifier le résultat de l’analyse et le contenu du fichier de sortie.
-* [Envoyer la diffusion](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=fr#creating-a-direct-mail-delivery#start-delivery){target="_blank"} : découvrez comment envoyer votre diffusion par courrier en générant le fichier d’extraction.
+* [Valider la diffusion](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=fr#validating){target="_blank"} : découvrez comment vérifier le résultat de l’analyse et le contenu du fichier de sortie.
+* [Envoyer la diffusion](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=fr#start-delivery){target="_blank"} : découvrez comment envoyer votre diffusion par courrier en générant le fichier d’extraction.
 
 
 

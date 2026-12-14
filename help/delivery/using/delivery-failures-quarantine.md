@@ -41,8 +41,8 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d7e5f68c0d2e0b94fd5cfdf2981bed29f33d9f62
-workflow-type: ht
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
 source-wordcount: '1797'
 ht-degree: 100%
 ---
@@ -57,7 +57,7 @@ ht-degree: 100%
 >
 >Cette page présente la **configuration spécifique à Campaign Classic v7** pour la gestion des rebonds d’e-mails et des quarantaines dans les déploiements hybrides et on-premise.
 
-## Présentation des échecs de diffusion
+## Présentation des échecs de diffusion {#understanding-delivery-failures}
 
 Pour connaître les concepts courants relatifs aux diffusions en échec, les types d’erreur et les conseils de dépannage, reportez-vous à la documentation [Présentation des diffusions en échec dans Campaign v8](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/monitor/delivery-failures){target="_blank"}.
 
@@ -143,7 +143,7 @@ Pour les installations on-premise, le MTA applique une règle unique de **gestio
 <!--![](assets/tech_quarant_domain_rules_02.png)-->
 
 * Vous pouvez choisir d’activer ou non certaines normes d’identification et clés de chiffrement pour vérifier le nom de domaine, comme **Sender ID**, **DomainKeys**, **DKIM**, **S/MIME**.
-* Les paramètres de **Relais SMTP** permettent de configurer l’adresse IP et le port d’un serveur relais pour un domaine particulier. Pour plus d’informations à ce sujet, consultez [cette section](../../installation/using/configuring-campaign-server.md#smtp-relay).
+* Les paramètres de **Relais SMTP** permettent de configurer l’adresse IP et le port d’un serveur relais pour un domaine particulier. Pour plus d’informations à ce sujet, consultez [cette section](../../installation/using/configuring-campaign-server.md).
 
 Si vos messages sont affichés avec la mention **[!UICONTROL Au nom de]** dans l’adresse de l’expéditeur ou de l’expéditrice, veillez à ne pas signer vos e-mails avec le **Sender ID**, qui est la norme d’authentification de messagerie exclusive de Microsoft, devenue obsolète. Si l&#39;option **[!UICONTROL Sender ID]** est activée, décochez la case correspondante et contactez l&#39;[Assistance clientèle d&#39;Adobe Campaign](https://helpx.adobe.com/fr/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html). Il n&#39;y aura aucune incidence sur la délivrabilité.
 

@@ -2,7 +2,6 @@
 product: campaign
 title: Inbox rendering dans Campaign
 description: Découvrez comment capturer les rendus des e-mails et y accéder dans un rapport dédié
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 feature: Inbox Rendering, Monitoring, Email Rendering
 role: User
 exl-id: a3294e70-ac96-4e51-865f-b969624528ce
@@ -44,12 +43,12 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: ht
-source-wordcount: '336'
-ht-degree: 100%
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
+source-wordcount: '309'
+ht-degree: 98%
 ---
-# Inbox rendering{#inbox-rendering}
+# Rendu de la boîte de réception{#inbox-rendering}
 
 Adobe Campaign s’appuie sur la solution de test d’e-mails en ligne [Litmus](https://litmus.com/email-testing) pour capturer les rendus des e-mails et les rendre disponibles dans un rapport dédié.
 
@@ -59,9 +58,7 @@ Adobe Campaign s’appuie sur la solution de test d’e-mails en ligne [Litmus](
 >
 >[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/deliverability-management/inbox-rendering){target="_blank"}
 
-## Activation de l&#39;Inbox rendering {#activating-inbox-rendering}
-
-[!BADGE On-premise et hybride]{type=Caution url="https://experienceleague.adobe.com/fr/docs/campaign-classic/using/installing-campaign-classic/architecture-and-hosting-models/hosting-models-lp/hosting-models" tooltip="S’applique uniquement aux déploiements on-premise et hybrides"}
+## Activation On-premise et hybride {#on-premise-hybrid-activation}
 
 Pour les clients hébergés et hybrides, l&#39;Inbox rendering est configuré pour votre instance par l&#39;assistance technique et les consultants d&#39;Adobe. Pour plus d&#39;informations, contactez votre chargé de compte Adobe.
 

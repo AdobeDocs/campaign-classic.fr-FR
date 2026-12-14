@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Modifier des formulaires
+title: Formulaires de saisie
 description: Modifier des formulaires
 feature: Configuration
 role: Developer
@@ -29,13 +29,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
 source-wordcount: '150'
 ht-degree: 46%
 ---
 
-# Modifier des formulaires{#editing-forms}
+# Formulaires de saisie{#editing-forms}
 
 Les spécialistes marketing et les opérateurs utilisent des formulaires de saisie pour créer, modifier et prévisualiser des enregistrements. Les formulaires affichent une représentation visuelle des informations.
 
