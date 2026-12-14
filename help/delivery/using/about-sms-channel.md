@@ -49,11 +49,11 @@ Pour en savoir plus sur le canal SMS, consultez la [documentation de Campaign v8
 
 Découvrez les principales étapes de création et d&#39;envoi d&#39;une diffusion SMS **dans la documentation de Campaign v8** :
 
-* [Créer une diffusion SMS](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/sms/create-sms){target="_blank"} : découvrez comment créer une diffusion SMS.
-* [Définir le contenu](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/sms/sms-content){target="_blank"} : découvrez comment définir et personnaliser le contenu d&#39;une diffusion SMS.
-* [Select de l&#39;audience](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/sms/sms-audience){target="_blank"} : découvrez comment configurer l&#39;audience d&#39;une diffusion SMS.
-* [Envoyer des BAT par SMS](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/sms/sms-proofs){target="_blank"} : découvrez comment envoyer des BAT d’une diffusion SMS.
-* [Envoyer à l&#39;audience](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/sms/sms-send){target="_blank"} : découvrez comment envoyer une diffusion SMS à une audience.
+* [Créer une diffusion SMS](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/create-sms){target="_blank"} : découvrez comment créer une diffusion SMS.
+* [Définir le contenu](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-content){target="_blank"} : découvrez comment définir et personnaliser le contenu d&#39;une diffusion SMS.
+* [Select de l&#39;audience](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-audience){target="_blank"} : découvrez comment configurer l&#39;audience d&#39;une diffusion SMS.
+* [Envoyer des BAT par SMS](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-proofs){target="_blank"} : découvrez comment envoyer des BAT d’une diffusion SMS.
+* [Envoyer à l&#39;audience](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/sms-send){target="_blank"} : découvrez comment envoyer une diffusion SMS à une audience.
 
 
 >[!TAB Configuration du canal SMS]
@@ -62,9 +62,9 @@ Reportez-vous à ces pages pour savoir comment configurer le canal SMS **dans la
 
 * [Paramètres de diffusion SMS](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/sms/config-sms/sms-delivery-settings){target="_blank"} : découvrez comment configurer une diffusion SMS.
 * [Paramètres du compte externe SMPP](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/sms/config-sms/smpp-external-account){target="_blank"} : découvrez comment configurer le compte externe SMPP.
-* [Validation d’une connexion SMPP](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connection){target="_blank"} : découvrez comment valider une connexion SMPP.
-* [Infrastructure de mid-sourcing](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/sms/config-sms/sms-mid-sourcing){target="_blank"} : découvrez comment configurer une diffusion SMS dans une infrastructure de mid-sourcing.
-* [Description du connecteur SMPP](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connector-delivery){target="_blank"} : découvrez les paramètres du connecteur SMPP dans les diffusions.
+* [Validation d’une connexion SMPP](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connection){target="_blank"} : découvrez comment valider une connexion SMPP.
+* [Infrastructure de mid-sourcing](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/sms-mid-sourcing){target="_blank"} : découvrez comment configurer une diffusion SMS dans une infrastructure de mid-sourcing.
+* [Description du connecteur SMPP](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/sms/config-sms/smpp-connector-delivery){target="_blank"} : découvrez les paramètres du connecteur SMPP dans les diffusions.
 
 
 >[!ENDTABS]
