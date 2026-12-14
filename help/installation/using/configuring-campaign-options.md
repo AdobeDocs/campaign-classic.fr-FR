@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '3901'
-ht-degree: 100%
+source-wordcount: '3937'
+ht-degree: 99%
 ---
 # Liste des options de Campaign Classic{#configuring-campaign-options}
 
@@ -318,11 +318,11 @@ Le nœud **[!UICONTROL Administration / Plateforme / Options]** vous permet de p
  <tbody> 
   <tr> 
    <td> <span class="uicontrol">NcmRessourcesDir</span> <br /> </td> 
-   <td> Emplacement des ressources pour la publication dans la console cliente d'Adobe Campaign. Voir <a href="../../delivery/using/formatting.md#image-referencing">cette section</a>.<br /> </td> 
+   <td> Emplacement des ressources pour la publication dans la console cliente d'Adobe Campaign. Voir <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">cette section</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmRessourcesDirPreview</span> <br /> </td> 
-   <td> Emplacement des ressources pour la prévisualisation dans la console cliente d'Adobe Campaign. Voir <a href="../../delivery/using/formatting.md#image-referencing">cette section</a>.<br /> </td> 
+   <td> Emplacement des ressources pour la prévisualisation dans la console cliente d'Adobe Campaign. Voir <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">cette section</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsDelivery_DefaultIgnoredImage</span> <br /> </td> 
@@ -342,7 +342,7 @@ Le nœud **[!UICONTROL Administration / Plateforme / Options]** vous permet de p
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmPublishingDir</span> <br /> </td> 
-   <td> Répertoire utilisé comme racine pour les publications.<br /> Pour plus d’informations sur la génération du contenu HTML et Texte, consultez <a href="../../delivery/using/using-a-content-template.md">cette section</a>.<br /> </td> 
+   <td> Répertoire utilisé comme racine pour les publications.<br /> Pour plus d’informations sur la génération du contenu HTML et Texte, consultez <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/using-a-content-template" target="_blank">cette section</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkImageUrl</span> <br /> </td> 

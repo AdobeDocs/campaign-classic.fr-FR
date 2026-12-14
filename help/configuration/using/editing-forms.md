@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Modifier des formulaires
+title: Formulaires de saisie
 description: Modifier des formulaires
 feature: Configuration
 role: Developer
@@ -29,13 +29,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
 source-wordcount: '150'
 ht-degree: 46%
 ---
 
-# Modifier des formulaires{#editing-forms}
+# Formulaires de saisie{#editing-forms}
 
 Les spécialistes marketing et les opérateurs utilisent des formulaires de saisie pour créer, modifier et prévisualiser des enregistrements. Les formulaires affichent une représentation visuelle des informations.
 
@@ -43,9 +43,9 @@ Les spécialistes marketing et les opérateurs utilisent des formulaires de sais
 >
 >Dans le cadre de la transition de Campaign v7 vers v8, la documentation de Campaign Classic a été rationalisé et réorganisé. Les fonctionnalités communes sont désormais disponibles exclusivement dans le jeu de documentation de Campaign v8. Pour savoir comment créer, modifier et valider des formulaires de saisie, reportez-vous à la documentation de Campaign v8.
 >
->[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
+>[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
 
 ## Formulaires de saisie dans la documentation de Campaign v8 {#v8-documentation}
 
-* [Modifier les formulaires](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} (documentation de Campaign v8) : types de formulaires, images, créer un formulaire simple ou à plusieurs pages, modifier un formulaire d’usine et valider les formulaires.
+* [Modifier les formulaires](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} (documentation de Campaign v8) : types de formulaires, images, créer un formulaire simple ou à plusieurs pages, modifier un formulaire d’usine et valider les formulaires.
 * [Formulaires de saisie](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} (documentation de Campaign v8) : structure, mise en forme, conteneurs et contrôles des formulaires de saisie.

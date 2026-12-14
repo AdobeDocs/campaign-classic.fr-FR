@@ -38,14 +38,12 @@ subfeature_v2:
 topic_v2:
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: 75d65377f93a40be104f7ec817e6a7609cccaf93
-workflow-type: ht
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
+workflow-type: tm+mt
 source-wordcount: '149'
 ht-degree: 100%
 ---
 # Connecteurs CRM{#crm-connectors}
-
-
 
 ## Prise en main des connecteurs CRM {#about-crm-connectors}
 

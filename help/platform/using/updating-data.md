@@ -32,10 +32,10 @@ subfeature_v2:
 topic_v2:
   - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
     internal-label: Data management
-source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '811'
-ht-degree: 98%
+source-wordcount: '837'
+ht-degree: 96%
 ---
 # Mise à jour de données{#updating-data}
 
@@ -122,7 +122,7 @@ Le contenu d’une liste peut être exporté. Pour configurer et exécuter l’e
 
 ## S’abonner à un service {#subscribing-to-a-service}
 
-Dans la plupart des cas, les destinataires s’abonnent à une newsletter par le biais d’une page de destination dédiée, comme expliqué dans [cette section](../../delivery/using/managing-subscriptions.md). Cependant, les profils des personnes destinataires filtrées peuvent être abonnés manuellement à un service (newsletter ou service viral). Pour cela :
+Dans la plupart des cas, les destinataires s’abonnent à une newsletter par le biais d’une page de destination dédiée, comme expliqué dans [cette section](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}. Cependant, les profils des personnes destinataires filtrées peuvent être abonnés manuellement à un service (newsletter ou service viral). Pour cela :
 
 1. Sélectionnez les destinataires à abonner et cliquez avec le bouton droit de la souris.
 1. Sélectionnez **[!UICONTROL Actions > Abonner la sélection à un service]**.
@@ -152,4 +152,4 @@ Vous pouvez vérifier le traitement depuis l&#39;onglet **[!UICONTROL Abonnement
 
 >[!NOTE]
 >
->Pour plus d&#39;informations sur la création et le paramétrage des services, consultez [cette page](../../delivery/using/managing-subscriptions.md).
+>Pour plus d&#39;informations sur la création et le paramétrage des services, consultez [cette page](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}.
