@@ -39,10 +39,10 @@ Les adresses de contrôle permettent de recevoir une copie d’une diffusion afi
 
 >[!TAB Documentation sur les adresses de contrôle]
 
-Pour en savoir plus sur les adresses de contrôle, consultez la [documentation de Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target=_blank}.
+Pour en savoir plus sur les adresses de contrôle, consultez la [documentation de Campaign v8](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target=_blank}.
 
 
-[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"}
+[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"}
 
 
 >[!TAB Utiliser des adresses de contrôle]
