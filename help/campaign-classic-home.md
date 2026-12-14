@@ -127,7 +127,7 @@ Le contenu documenté dans la documentation de Campaign v8 a été supprimé de
 | Création et envoi de diffusions | [Créer un message](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/create-message){target="_blank"} |
 | Rapports, analyses descriptives et cubes | [Prise en main du reporting](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/analytics/reports/gs-reporting){target="_blank"} |
 | Tests A/B | [Prise en main des tests A/B](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"} |
-| Adresses de contrôle | [Adresses de contrôle](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} |
+| Adresses de contrôle | [Adresses de contrôle](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} |
 | Services et abonnements | [Gérer les abonnements](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"} |
 | Module de gestion de contenu | [À propos de la gestion de contenu](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management){target="_blank"} |
 | Autorisations | [Commencer avec les autorisations](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"} |
