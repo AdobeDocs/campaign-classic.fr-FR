@@ -49,8 +49,8 @@ Pour en savoir plus sur les adresses de contrôle, consultez la [documentation d
 
 Découvrez comment utiliser les adresses de contrôle **dans la documentation de Campaign v8** :
 
-* [Cas d’utilisation : sélection des adresses de contrôle selon des critères](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-selecting-seed-addresses-on-criteria){target="_blank"} : sélectionnez les adresses de contrôle en fonction de critères de sélection spécifiques.
-* [Cas pratique : configurez la substitution des champs](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-configuring-the-field-substitution){target="_blank"} : remplissez les champs vides des adresses de contrôle avec les valeurs de la liste des destinataires.
+* [Cas d’utilisation : sélection des adresses de contrôle selon des critères](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-selecting-seed-addresses-on-criteria){target="_blank"} : sélectionnez les adresses de contrôle en fonction de critères de sélection spécifiques.
+* [Cas pratique : configurez la substitution des champs](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-configuring-the-field-substitution){target="_blank"} : remplissez les champs vides des adresses de contrôle avec les valeurs de la liste des destinataires.
 
 
 >[!ENDTABS]

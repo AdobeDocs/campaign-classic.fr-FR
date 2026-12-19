@@ -158,7 +158,7 @@ Le tableau ci-après répertorie tous les packages natifs de Campaign.
   </tr> 
   <tr> 
    <td> Gestion de contenu (Content Manager)<br /> </td> 
-   <td> Crée des newsletters récurrentes ou un site web, puis valide et publie vos messages. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">En savoir plus</a> <br /> </td> 
+   <td> Crée des newsletters récurrentes ou un site web, puis valide et publie vos messages. <a href="https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">En savoir plus</a> <br /> </td> 
    <td> </td>
   </tr> 
   <tr> 

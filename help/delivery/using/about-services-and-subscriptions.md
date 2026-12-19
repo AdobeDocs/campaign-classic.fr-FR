@@ -51,18 +51,18 @@ Adobe Campaign permet de créer et d’administrer des services d’information
 
 >[!TAB Documentation sur les services et les abonnements]
 
-Pour en savoir plus sur les services et les abonnements, consultez la [documentation de Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}.
+Pour en savoir plus sur les services et les abonnements, consultez la [documentation de Campaign v8](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}.
 
 
-[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
+[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
 
 
 >[!TAB Abonnements et partage]
 
 Découvrez comment gérer les services, les abonnements et le partage de vos diffusions **dans la documentation de Campaign v8** :
 
-* [Gérer les abonnements](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"} : créez et administrez des services d&#39;information et gérez les abonnements.
-* [Marketing viral et social](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"} : laissez les destinataires partager vos diffusions avec leur réseau et suivre le partage.
+* [Gérer les abonnements](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"} : créez et administrez des services d&#39;information et gérez les abonnements.
+* [Marketing viral et social](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"} : laissez les destinataires partager vos diffusions avec leur réseau et suivre le partage.
 
 
 >[!ENDTABS]
