@@ -39,32 +39,32 @@ Les tests A/B vous permettent d’envoyer plusieurs versions d’une diffusion �
 
 >[!TAB Documentation sur les tests A/B]
 
-Pour en savoir plus sur les tests AB, consultez la [documentation de Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target=_blank}.
+Pour en savoir plus sur les tests AB, consultez la [documentation de Campaign v8](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target=_blank}.
 
 
-[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"}
+[![image](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/a-b-testing/get-started-a-b-testing){target="_blank"}
 
 
 >[!TAB Cas d’utilisation du test A/B : préparation]
 
 Découvrez comment configurer les tests A/B et préparer le cas d’utilisation **dans la documentation de Campaign v8** :
 
-* [Configurer les tests A/B](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/configuring-a-b-testing){target="_blank"} : configurez les tests A/B.
-* [À propos de ce cas pratique](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-use-case){target="_blank"} : comparez deux contenus de diffusion par e-mail via un workflow de ciblage.
-* [Créer un workflow de ciblage](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-targeting-workflow){target="_blank"} : étape 1 du cas d&#39;utilisation.
-* [Configurer des échantillons de population](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-population-samples){target="_blank"} : étape 2 du cas d’utilisation.
-* [Créer les modèles de diffusion](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-delivery-templates){target="_blank"} : étape 3 du cas d&#39;utilisation.
+* [Configurer les tests A/B](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/a-b-testing/configuring-a-b-testing){target="_blank"} : configurez les tests A/B.
+* [À propos de ce cas pratique](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-use-case){target="_blank"} : comparez deux contenus de diffusion par e-mail via un workflow de ciblage.
+* [Créer un workflow de ciblage](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-targeting-workflow){target="_blank"} : étape 1 du cas d&#39;utilisation.
+* [Configurer des échantillons de population](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-population-samples){target="_blank"} : étape 2 du cas d’utilisation.
+* [Créer les modèles de diffusion](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-delivery-templates){target="_blank"} : étape 3 du cas d&#39;utilisation.
 
 
 >[!TAB Cas d’utilisation du test A/B : envoi et résultats]
 
 Reportez-vous à ces pages pour compléter le cas d’utilisation **dans la documentation de Campaign v8** :
 
-* [Configurez les diffusions](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-configuring-deliveries){target="_blank"} : étape 4 du cas d&#39;utilisation.
-* [Créer le script](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-script){target="_blank"} : étape 5 du cas d&#39;utilisation.
-* [Définissez la diffusion finale](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-final-delivery){target="_blank"} : étape 6 du cas d&#39;utilisation.
-* [Démarrer le workflow](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-start-workflow){target="_blank"} : étape 7 du cas d&#39;utilisation.
-* [Analysez le résultat](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-analyzing){target="_blank"} : étape 8 du cas d&#39;utilisation.
+* [Configurez les diffusions](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-configuring-deliveries){target="_blank"} : étape 4 du cas d&#39;utilisation.
+* [Créer le script](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-script){target="_blank"} : étape 5 du cas d&#39;utilisation.
+* [Définissez la diffusion finale](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-final-delivery){target="_blank"} : étape 6 du cas d&#39;utilisation.
+* [Démarrer le workflow](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-start-workflow){target="_blank"} : étape 7 du cas d&#39;utilisation.
+* [Analysez le résultat](https://experienceleague.adobe.com/fr/docs/campaign/campaign-v8/send/a-b-testing/use-case/a-b-testing-uc-analyzing){target="_blank"} : étape 8 du cas d&#39;utilisation.
 
 
 >[!ENDTABS]
